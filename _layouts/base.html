@@ -1,0 +1,51 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign s = site.data.site -%}
+{%- assign pr = s.professor -%}
+{%- assign parts = page.url | split: "/" -%}
+{%- assign depth = parts | size | minus: 2 -%}
+{%- assign root = "" -%}
+{%- if depth > 0 -%}{%- for i in (1..depth) -%}{%- assign root = root | append: "../" -%}{%- endfor -%}{%- endif -%}
+{%- if page.lang == "en" -%}
+  {%- assign home = root | append: "en/" -%}{%- assign other = root | append: page.key | append: ".html" -%}{%- assign O = "ko" -%}
+{%- else -%}
+  {%- assign home = root -%}{%- assign other = root | append: "en/" | append: page.key | append: ".html" -%}{%- assign O = "en" -%}
+{%- endif -%}
+{%- assign ak = "address_" | append: page.lang -%}
+{%- assign tk = "title_" | append: page.lang -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.key != "index" %}{{ t.nav[page.key] }} · {% endif %}{{ pr[page.lang] }}</title>
+<meta name="claude:search" content="Bilingual (Korean and English) homepage of a university cryptography professor and lab: research areas, recent papers, biography, searchable publication list, members and alumni, internship guide and materials.">
+{% if site.demo %}<meta name="robots" content="noindex, nofollow">
+{% endif %}<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="{{ root }}assets/base.css">
+<link rel="stylesheet" href="{{ root }}assets/{{ site.style }}.css">
+</head>
+<body class="p-{{ page.key }}">
+{% if site.demo %}<div class="demo">{% if page.lang == "en" %}This is a demo of a new design. The current site is <a href="https://web.math.snu.ac.kr/~jhcheon/xe2/">web.math.snu.ac.kr/~jhcheon</a>.{% else %}새 디자인 데모입니다. 지금 사이트는 <a href="https://web.math.snu.ac.kr/~jhcheon/xe2/">web.math.snu.ac.kr/~jhcheon</a>입니다.{% endif %}</div>{% endif %}
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="{{ home }}index.html">{{ pr[page.lang] }} <span>{{ pr[O] }}</span></a>
+    <nav class="nav scroll" aria-label="menu">
+      {%- for k in site.data.nav -%}
+      <a href="{{ home }}{{ k }}.html"{% if k == page.key %} aria-current="page"{% endif %}>{{ t.nav[k] }}</a>
+      {%- endfor -%}
+      <a class="lang" href="{{ other }}" hreflang="{{ t.other_lang }}">{{ t.other }}</a>
+    </nav>
+  </div>
+</header>
+<main>
+{{ content }}
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <strong>{{ pr[page.lang] }}</strong> · {{ pr[tk] }}
+    <p>{{ s.contact[ak] }}<br>{{ t.phone }} {{ s.contact.phone }} · {{ t.fax }} {{ s.contact.fax }} · {{ t.email }} {{ s.contact.email }}</p>
+  </div>
+</footer>
+<script src="{{ root }}assets/site.js"></script>
+</body>
+</html>

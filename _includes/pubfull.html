@@ -1,0 +1,7 @@
+{%- assign p = include.p -%}
+{%- assign total = site.data.publications | size -%}
+{%- for q in site.data.publications -%}{%- if q.title == p.title -%}{%- assign no = total | minus: forloop.index0 -%}{%- break -%}{%- endif -%}{%- endfor -%}
+<li class="p" data-year="{{ p.year }}"><span class="no">{{ no }}</span>
+  <span class="pt">{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</span>
+  <span class="pa">{{ p.authors }}</span>
+  <span class="pv">{{ p.venue }}{% if p.year_inferred %} <span class="tag">{{ site.data.i18n[page.lang].inferred }}</span>{% endif %}</span></li>

@@ -1,0 +1,6 @@
+{%- assign p = include.p -%}
+<li data-year="{{ p.year }}">
+  <span class="pt">{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</span>
+  <span class="pa">{{ p.authors }}</span>
+  <span class="pv">{{ p.venue }}{% if p.year_inferred %} <span class="tag">{{ site.data.i18n[page.lang].inferred }}</span>{% endif %}</span>
+</li>

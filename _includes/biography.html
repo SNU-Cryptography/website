@@ -1,0 +1,18 @@
+{%- assign t = site.data.i18n[page.lang] -%}{%- assign s = site.data.site -%}{%- assign pr = s.professor -%}
+{%- assign L = page.lang -%}{%- assign bk = "bio_" | append: L -%}{%- assign ik = "interests_" | append: L -%}{%- assign ak = "address_" | append: L -%}
+<section class="head"><div class="wrap"><h1>{{ t.nav.biography }}</h1></div></section>
+<div class="wrap a-main bio">
+  <aside class="a-side">{% include profile-card.html %}</aside>
+  <div class="a-body">
+    {%- assign mdtext = pr[bk] -%}{% include md.html text=mdtext %}
+    <h2>{{ t.interests }}</h2>
+    <ul class="interests">{% for i in pr[ik] %}<li>{{ i }}</li>{% endfor %}</ul>
+    <h2>{{ t.contact }}</h2>
+    <dl class="ct wide">
+      <dt>{{ t.address }}</dt><dd>{{ s.contact[ak] }}</dd>
+      <dt>{{ t.phone }}</dt><dd>{{ s.contact.phone }}</dd>
+      <dt>{{ t.fax }}</dt><dd>{{ s.contact.fax }}</dd>
+      <dt>{{ t.email }}</dt><dd>{{ s.contact.email }}</dd>
+    </dl>
+  </div>
+</div>

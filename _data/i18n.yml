@@ -1,0 +1,115 @@
+# 화면에 나오는 짧은 문구. 메뉴 이름을 바꾸려면 여기를 고칩니다.
+ko:
+  other: English
+  other_lang: en
+  nav:
+    index: 홈
+    biography: 약력
+    publications: 논문
+    lab: 연구실
+    apply: 지원 안내
+    materials: 자료
+  hero_title: 암호화된 채로 계산합니다
+  hero_lead: 데이터를 해독하지 않고 연산하는 동형암호, 양자컴퓨터에도 안전한 양자내성암호를 연구합니다.
+  diagram:
+    data: 데이터 x
+    result: 결과 f(x)
+    enc: 암호화
+    dec: 복호화
+    compute: 암호문 그대로 연산
+    hidden: 서버는 x를 볼 수 없음
+  research: 연구 분야
+  interests: 연구 관심사
+  news: 최근 논문
+  all_pubs: 전체 논문
+  pubs_count: 편의 논문
+  bio: 약력
+  contact: 연락처
+  address: 주소
+  phone: 전화
+  fax: 팩스
+  email: 이메일
+  office: 연구실
+  members: 구성원
+  current: 재학생
+  postdocs: 박사후연구원
+  phd: 박사 졸업생
+  ms: 석사 졸업생
+  mis: 수리정보과학과 졸업생
+  graduated: 졸업
+  name: 이름
+  now: 현재
+  search: 제목, 저자, 학회로 찾기
+  all_years: 전체
+  shown: 편 표시
+  apply_lead: 학부생과 대학원생 인턴을 모집합니다. 인턴으로 연구실 생활을 먼저 경험해 보세요.
+  apply_contact: 지원서 제출 및 문의
+  apply_form: 지원서 양식
+  program: 인턴십 프로그램 홈페이지
+  curriculum: CKKS 커리큘럼
+  curriculum_more: 커리큘럼 전체 보기
+  talks: 강연과 영상
+  articles: 언론 기사
+  links: 링크
+  edit: 이 목록 고치기
+  edit_note: 이 목록은 파일 하나에서 나옵니다.
+  translated: 번역 초안
+  inferred: 연도 추정
+  photo_alt: 천정희 교수 사진
+en:
+  other: 한국어
+  other_lang: ko
+  nav:
+    index: Main
+    biography: Biography
+    publications: Publications
+    lab: About Our Lab
+    apply: How to Apply
+    materials: Materials
+  hero_title: Computing on encrypted data
+  hero_lead: We study homomorphic encryption, which computes on data without decrypting it, and post-quantum cryptography, which stays secure against quantum computers.
+  diagram:
+    data: Data x
+    result: Result f(x)
+    enc: Encrypt
+    dec: Decrypt
+    compute: Compute on ciphertexts
+    hidden: The server never sees x
+  research: Research
+  interests: Research interests
+  news: What's new
+  all_pubs: All publications
+  pubs_count: publications
+  bio: Biography
+  contact: Contact
+  address: Address
+  phone: Phone
+  fax: Fax
+  email: Email
+  office: Office
+  members: Members
+  current: Current students
+  postdocs: Postdoctoral researchers
+  phd: Ph.D. alumni
+  ms: Master's alumni
+  mis: Alumni, Dept. of Mathematical Information Science
+  graduated: Graduated
+  name: Name
+  now: Now
+  search: Search title, author or venue
+  all_years: All
+  shown: shown
+  apply_lead: We recruit undergraduate and graduate interns. An internship is the way to get to know the lab first.
+  apply_contact: Applications and questions
+  apply_form: Application form
+  program: Internship program website
+  curriculum: CKKS curriculum
+  curriculum_more: Full curriculum
+  talks: Talks and videos
+  articles: In the press
+  links: Links
+  edit: Edit this list
+  edit_note: This list comes from a single data file.
+  translated: Translated draft
+  inferred: year inferred
+  photo_alt: Photo of Prof. Jung Hee Cheon

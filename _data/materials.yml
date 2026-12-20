@@ -1,0 +1,107 @@
+# 자료 페이지. 강연·영상(talks), 언론 기사(articles, 최신순), 외부 링크(links).
+# 제목은 원문 그대로 두므로 한국어 제목만 있는 항목도 있습니다.
+
+talks:
+- title: 연구실 소개 PPT
+  url: https://docs.google.com/presentation/d/1EHqgFyjFP7AbDBJ2QZQbgWzOEny6fSC1/edit?usp=sharing
+  note: Last updated Oct 2026
+- title: 동형암호 기반의 Encrypted LLM과 AI 데이터 보호
+  url: https://www.youtube.com/watch?v=j7QmCiowz7k
+  note: 국가인공지능전략위원회 보안특위 세미나 · 90분
+- title: AI강국 되려면 파운데이션 모델만큼 암호화 기술 중요하다
+  url: https://www.youtube.com/watch?v=UbaqQd6AdBc
+  note: 박영선의 테크토크 · 20분
+- title: 동형암호 소개 영상
+  url: https://youtu.be/BylWT5gsgfM
+  note: National Science Foundation (NSF)
+- title: 동형암호 기술 동향 및 실증 세미나
+  url: https://smartauth.cloudike.kr/public/ychMhCz0
+  note: 2018/11/19 개인식별 방지 기술 세미나
+- title: 서울대학교 산업수학센터 동형암호 강연
+  url: https://youtu.be/38GE7SLYYGo
+  note: 50분
+- title: 포스코 청암재단 과학상 수상자 소개 영상
+  url: https://youtu.be/OYV0J7G4yZc
+  note: 5분
+- title: "AI의 역습! 암호가 세상을 구한다 (1편)"
+  url: https://ikaos.org/kaos/video/view.php?id=1555
+  note: 2024 카오스강연 S1 '세상에 나쁜 수학은 없다' 3강
+- title: "AI의 역습! 암호가 세상을 구한다 (2편)"
+  url: http://ikaos.org/kaos/video/view.php?id=1556
+  note: 2024 카오스강연 S1 '세상에 나쁜 수학은 없다' 3강
+- title: "국가기술지식정보서비스 NTIS 인터뷰 영상 [과찬의말씀 76화]"
+  url: https://blog.naver.com/ntislove/223007673555
+
+articles:
+- date: 2026.05.12
+  outlet: 연합뉴스
+  title: "[실제 만나보니] 동형암호로 AI 해킹 막는다…천정희의 보안 해법"
+  url: https://www.yna.co.kr/view/AKR20260512060400017
+- date: 2026.03.10
+  outlet: 머니투데이
+  title: "'애플의 100만배', AI 기억저장소 해킹 막는 '동형암호' 뭐길래"
+  url: https://www.mt.co.kr/tech/2026/03/10/2026030915570039080
+- date: 2025.09.11
+  outlet: 중앙일보
+  title: "SKT도 KT도 털렸다...서울대 정보보호 대학원 만든다[팩플]"
+  url: https://www.joongang.co.kr/article/25366156
+- date: 2022.01.11
+  outlet: 아주경제
+  title: "[마이데이터 A to Z] ③ 안전한 데이터 활용, 철저한 보호 기반 마련돼야"
+  url: https://m.ajunews.com/amp/20220110144235101
+- date: 2017.12.21
+  outlet: 동아일보
+  title: 암호화된 개인정보 분석-활용 가능해져
+  url: http://news.donga.com/3/all/20171220/87843698/1
+- date: 2017.12.20
+  outlet: 디지털타임스
+  title: 암호화된 개인정보, 복호화 없이 분석 가능해진다
+  url: http://www.dt.co.kr/contents.html?article_no=2017122002109960041001
+- date: 2017.12.20
+  outlet: 아이뉴스24
+  title: 암호화된 개인정보 분석·활용 가능해진다... 과기정통부-서울대, 동형암호 기술 개발
+  url: http://news.inews24.com/php/news_view.php?g_serial=1067131&g_menu=020200
+- date: 2017.12.20
+  outlet: 서울경제
+  title: 세계도 인정한 국내 '동형암호' 기술
+  url: http://www.sedaily.com/NewsView/1OOXGLQXXD
+- date: 2017.10.30
+  outlet: "YTN science: Find Math 2"
+  title: 보안과 수학
+  url: http://science.ytn.co.kr/program/program_view.php?s_mcd=1099&s_hcd=&key=201710300946297901&page=1
+- date: 2016.01.14
+  outlet: 동아일보
+  title: "“미래 암호 연구 안 하면 산업계 혼란 불 보듯 뻔해”"
+  url: http://dongascience.donga.com/news/view/9766
+- date: 2015.03.13
+  outlet: 동아일보
+  title: 최신 함수암호 무력화, 학계에 신선한 충격
+  url: http://news.donga.com/3/all/20150313/70100744/1
+- date: 2013.01.28
+  outlet: 글로벌뉴스통신
+  title: 클라우드컴퓨팅환경 앞당겨질 가능성 열려
+  url: http://www.globalnewsagency.kr/news/articleView.html?idxno=436
+- date: 2013.01.27
+  outlet: 매일경제
+  title: 서울대 천정희 교수팀 '4세대 암호 기술' 국내서 개발
+  url: http://news.mk.co.kr/newsRead.php?no=66624&year=2013
+
+links:
+- title: Elliptic News
+  url: http://ellipticnews.wordpress.com/
+- title: ASARC (Algebraic Structure and its Application Research Center)
+  url: http://asarc.kaist.ac.kr/
+- title: DBLP
+  url: http://dblp.uni-trier.de/
+- title: Cryptostats
+  url: http://www.cs.colorado.edu/~jrblack/cryptostats/stats.php
+- title: "Dan Boneh, Cryptography I (Coursera)"
+  url: https://www.coursera.org/learn/crypto/home/welcome
+- title: State-of-the-art of iO
+  url: https://sites.google.com/view/iostate-of-the-art/
+- title: MathCrypt 2018
+  url: http://crypto.iacr.org/2018/affevents/mathcrypt/page.html
+- title: MathCrypt 2019
+  url: http://imdarc.math.snu.ac.kr/MathCrypt2019
+- title: MathCrypt 2021
+  url: http://lab.algonics.net/temp/mathcrypt/mathcrypt.html

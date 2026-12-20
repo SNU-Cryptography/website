@@ -1,0 +1,28 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign pubs = site.data.publications -%}
+{%- assign total = pubs | size -%}
+{%- assign years = pubs | map: "year" | uniq -%}
+<section class="head">
+  <div class="wrap">
+    <h1>{{ t.nav.publications }} <span class="count">{{ total }}</span></h1>
+    {% include editlink.html file="publications.yml" %}
+    <div class="filter">
+      <input id="q" type="search" placeholder="{{ t.search }}" aria-label="{{ t.search }}">
+      <select id="yr" aria-label="year"><option value="">{{ t.all_years }}</option>{% for y in years %}<option>{{ y }}</option>{% endfor %}</select>
+      <span id="shown" class="small" data-suffix="{{ t.shown }}"></span>
+    </div>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    {%- assign groups = pubs | group_by: "year" | sort: "name" | reverse -%}
+    <ol class="pubs full" id="publist">
+    {%- for g in groups -%}
+      <li class="yh" data-year="{{ g.name }}">{{ g.name }}</li>
+      {%- for p in g.items -%}
+      {% include pubfull.html p=p %}
+      {%- endfor -%}
+    {%- endfor -%}
+    </ol>
+  </div>
+</section>
