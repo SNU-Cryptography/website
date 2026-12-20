@@ -1,0 +1,41 @@
+{%- assign t = site.data.i18n[page.lang] -%}{%- assign a = site.data.site.apply -%}{%- assign c = site.data.site.curriculum -%}
+{%- assign L = page.lang -%}
+{%- assign wk = "when_" | append: L -%}{%- assign bk = "body_" | append: L -%}{%- assign rk = "role_" | append: L -%}{%- assign nk = "note_" | append: L -%}
+<section class="head"><div class="wrap"><h1>{{ t.nav.apply }}</h1><p class="lead">{{ t.apply_lead }}</p></div></section>
+<section class="band">
+  <div class="wrap side">
+    <div class="tracks">
+      {%- for tr in a.tracks -%}
+      <article class="area">
+        <h2>{{ tr[L] }}</h2>
+        <p class="when">{{ tr[wk] }}</p>
+        {%- assign mdtext = tr[bk] -%}{% include md.html text=mdtext %}
+      </article>
+      {%- endfor -%}
+    </div>
+    <aside class="card">
+      <h3>{{ t.apply_contact }}</h3>
+      <ul class="plain">{% for p in a.contacts %}<li>{{ p[rk] }}<br><span class="o">{{ p.email }}</span></li>{% endfor %}</ul>
+      <p><a class="btn" href="{{ a.form_url }}">{{ t.apply_form }}</a></p>
+      <p><a class="more" href="{{ a.program_url }}">{{ t.program }} →</a></p>
+    </aside>
+  </div>
+</section>
+<section class="band alt" id="curriculum">
+  <div class="wrap">
+    <h2>{{ t.curriculum }}</h2>
+    {%- assign mdtext = c[nk] -%}{% include md.html text=mdtext %}
+    <ol class="curr">
+    {%- for part in c.parts -%}
+      <li><h3>{{ part.title }}</h3>
+        <ul class="plain">
+        {%- for it in part.items -%}
+          <li>{{ it.t }} {% for l in it.l %}{% if l contains "arxiv:" %}{% assign id = l | remove: "arxiv:" %}<a class="ref" href="https://arxiv.org/abs/{{ id }}">arXiv {{ id }}</a>{% else %}<a class="ref" href="https://eprint.iacr.org/{{ l }}">ePrint {{ l }}</a>{% endif %} {% endfor %}</li>
+        {%- endfor -%}
+        </ul>
+      </li>
+    {%- endfor -%}
+    </ol>
+    <p><a class="more" href="{{ c.url }}">ckks.org →</a></p>
+  </div>
+</section>

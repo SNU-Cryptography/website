@@ -1,0 +1,41 @@
+{%- include root.html -%}
+{%- assign t = site.data.i18n[page.lang] -%}{%- assign s = site.data.site -%}{%- assign pr = s.professor -%}
+{%- assign L = page.lang -%}{%- assign bk = "body_" | append: L -%}{%- assign tk = "title_" | append: L -%}
+{%- assign fhe = s.research[0] -%}{%- assign pqc = s.research[1] -%}
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>{{ t.hero_title }}</h1>
+      <div class="who"><img src="{{ root }}assets/{{ pr.photo }}" alt="{{ t.photo_alt }}" width="300" height="390"><p><b>{{ pr[L] }}</b><br>{{ pr[tk] }}</p></div>
+      <p>{{ t.hero_lead }}</p>
+    </div>
+    <figure class="diag">{% include fhe-diagram.html %}</figure>
+  </div>
+  <div class="strip">
+    <div class="wrap strip-grid">
+      <a href="lab.html"><em>CKKS · 2017</em><b>{{ fhe[L] }}</b><span>{% if L == "ko" %}부트스트래핑, 행렬 곱셈, 암호화된 LLM 추론{% else %}Bootstrapping, matrix multiplication, encrypted LLM inference{% endif %}</span></a>
+      <a href="lab.html"><em>Lizard · SMAUG · HAETAE</em><b>{{ pqc[L] }}</b><span>{% if L == "ko" %}격자 기반 암호와 전자서명 설계{% else %}Lattice-based encryption and signatures{% endif %}</span></a>
+      <a href="publications.html"><em>{{ site.data.publications | size }} {{ t.pubs_count }}</em><b>{{ t.nav.publications }}</b><span>CRYPTO, EUROCRYPT, ASIACRYPT, CCS</span></a>
+    </div>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <h2>{{ t.research }}</h2>
+    {%- assign mdtext = s.about[L] -%}{% include md.html text=mdtext %}
+    <div class="two">{% include research.html %}</div>
+  </div>
+</section>
+<section class="band alt">
+  <div class="wrap side">
+    <div>
+      <h2>{{ t.news }}</h2>
+      {% include news.html %}
+      <p><a class="more" href="publications.html">{{ t.all_pubs }} →</a></p>
+    </div>
+    <aside class="card">
+      <h3>{{ t.curriculum }}</h3>
+      {% include curriculum-short.html %}
+    </aside>
+  </div>
+</section>

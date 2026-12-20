@@ -1,0 +1,13 @@
+{%- include root.html -%}
+{%- assign t = site.data.i18n[page.lang] -%}{%- assign s = site.data.site -%}{%- assign pr = s.professor -%}
+{%- assign L = page.lang -%}{%- if L == "ko" -%}{%- assign O = "en" -%}{%- else -%}{%- assign O = "ko" -%}{%- endif -%}
+{%- assign tk = "title_" | append: L -%}{%- assign okk = "office_" | append: L -%}
+<img class="photo" src="{{ root }}assets/{{ pr.photo }}" alt="{{ t.photo_alt }}" width="300" height="390">
+<h1 class="pname">{{ pr[L] }} <span>{{ pr[O] }}</span></h1>
+<p class="role">{{ pr[tk] }}</p>
+<ul class="plinks">{% for l in pr.links %}<li><a href="{{ l.url }}">{{ l.title }}</a></li>{% endfor %}</ul>
+<dl class="ct">
+  <dt>{{ t.office }}</dt><dd>{{ s.contact[okk] }}</dd>
+  <dt>{{ t.phone }}</dt><dd>{{ s.contact.phone }}</dd>
+  <dt>{{ t.email }}</dt><dd>{{ s.contact.email }}</dd>
+</dl>

@@ -1,0 +1,7 @@
+{%- assign L = page.lang -%}{%- assign bk = "body_" | append: L -%}
+{%- for r in site.data.site.research -%}
+<article class="area">
+  <h3>{{ r[L] }}</h3>
+  {%- assign mdtext = r[bk] -%}{% include md.html text=mdtext %}
+</article>
+{%- endfor -%}

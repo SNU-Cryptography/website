@@ -1,0 +1,51 @@
+# main에 push하면 디자인 A와 C를 빌드해 GitHub Pages에 올립니다.
+# /    디자인 고르는 페이지 (_chooser/index.html)
+# /a/  A. 클래식 교수 홈페이지
+# /c/  C. 연구 쇼케이스
+name: Pages
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+      - run: gem install jekyll -v 4.4.1 --no-document
+      - name: Build A and C
+        run: |
+          jekyll build -d _site/a
+          jekyll build --config _config.yml,_config_c.yml -d _site/c
+          cp _chooser/index.html _site/index.html
+      - uses: actions/upload-pages-artifact@v5
+        if: github.event_name != 'pull_request'
+        with:
+          path: _site
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

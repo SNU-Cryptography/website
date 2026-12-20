@@ -1,0 +1,5 @@
+<ol class="pubs compact">
+  {%- for p in site.data.publications limit: 6 -%}
+  {% include pub.html p=p %}
+  {%- endfor -%}
+</ol>

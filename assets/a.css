@@ -1,0 +1,16 @@
+/* A. 클래식 교수 홈페이지: 흰 바탕, 왼쪽 프로필 카드, 오른쪽 본문 */
+.a-main{display:grid;grid-template-columns:260px minmax(0,1fr);gap:56px;padding-block:48px 72px}
+.a-side{position:sticky;top:96px;align-self:start}
+.a-body section+section{margin-top:52px}
+.a-body h2{font-size:20px;margin-top:0;padding-bottom:10px;border-bottom:1px solid var(--line);position:relative}
+.a-body h2::after{content:"";position:absolute;left:0;bottom:-1px;width:36px;height:2px;background:var(--gold)}
+.bio .a-body h2{margin-top:2em}
+.bio .a-body > p:first-child{margin-top:0}
+.head{border-bottom:1px solid var(--line)}
+.head + .bio{padding-top:40px}
+@media(max-width:880px){
+  .a-main{grid-template-columns:1fr;gap:36px;padding-top:28px}
+  .a-side{position:static;display:grid;grid-template-columns:112px minmax(0,1fr);column-gap:18px;align-items:start}
+  .a-side .photo{width:112px;grid-row:span 4;margin:0}
+  .a-side .ct{grid-column:1/-1;margin-top:14px}
+}

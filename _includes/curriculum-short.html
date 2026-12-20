@@ -1,0 +1,4 @@
+{%- assign t = site.data.i18n[page.lang] -%}{%- assign c = site.data.site.curriculum -%}{%- assign nk = "note_" | append: page.lang -%}
+{%- assign mdtext = c[nk] -%}{% include md.html text=mdtext %}
+<ol class="steps">{% for part in c.parts %}<li>{{ part.title }}</li>{% endfor %}</ol>
+<p><a class="more" href="apply.html#curriculum">{{ t.curriculum_more }} →</a> · <a class="more" href="{{ c.url }}">ckks.org</a></p>

@@ -1,0 +1,26 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign d = site.data.materials -%}
+<section class="head">
+  <div class="wrap">
+    <h1>{{ t.nav.materials }}</h1>
+    {% include editlink.html file="materials.yml" %}
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <h2>{{ t.talks }}</h2>
+    <ul class="list">{% for x in d.talks %}<li><a href="{{ x.url }}">{{ x.title }}</a>{% if x.note %}<span class="o">{{ x.note }}</span>{% endif %}</li>{% endfor %}</ul>
+  </div>
+</section>
+<section class="band alt">
+  <div class="wrap">
+    <h2>{{ t.articles }}</h2>
+    <ul class="list">{% for x in d.articles %}<li><span class="y">{{ x.date }}</span> <a href="{{ x.url }}">{{ x.title }}</a><span class="o">{{ x.outlet }}</span></li>{% endfor %}</ul>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <h2>{{ t.links }}</h2>
+    <ul class="chips">{% for x in d.links %}<li><a href="{{ x.url }}">{{ x.title }}</a></li>{% endfor %}</ul>
+  </div>
+</section>

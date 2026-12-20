@@ -1,0 +1,47 @@
+{%- assign t = site.data.i18n[page.lang] -%}{%- assign s = site.data.site -%}{%- assign m = site.data.members -%}
+{%- assign L = page.lang -%}{%- if L == "ko" -%}{%- assign O = "en" -%}{%- else -%}{%- assign O = "ko" -%}{%- endif -%}
+{%- assign pk = "position_" | append: L -%}{%- assign ck = "closing_" | append: L -%}
+<section class="head"><div class="wrap"><h1>{{ t.nav.lab }}</h1>
+  {%- assign mdtext = s.about[L] -%}{% include md.html text=mdtext %}</div></section>
+<section class="band">
+  <div class="wrap">
+    <div class="two">{% include research.html %}</div>
+    {%- assign mdtext = s.about[ck] -%}{% include md.html text=mdtext %}
+  </div>
+</section>
+<section class="band alt" id="members">
+  <div class="wrap">
+    <h2>{{ t.current }} <span class="count">{{ m.current | size }}</span></h2>
+    {% include editlink.html file="members.yml" %}
+    <ul class="people">
+      {%- for p in m.current -%}
+      <li>{% if p.url %}<a href="{{ p.url }}">{{ p[L] }}</a>{% else %}<span class="nm">{{ p[L] }}</span>{% endif %}<span class="o">{{ p[O] }}</span><span class="y">{{ p.since }}–</span></li>
+      {%- endfor -%}
+    </ul>
+    <h2>{{ t.postdocs }}</h2>
+    <ul class="people">{% for p in m.postdocs %}<li><span class="nm">{{ p[L] | default: p.en }}</span><span class="y">{{ p.since }}–</span></li>{% endfor %}</ul>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <h2>{{ t.phd }} <span class="count">{{ m.phd | size }}</span></h2>
+    <table class="alumni stack">
+      <thead><tr><th>{{ t.graduated }}</th><th>{{ t.name }}</th><th>{{ t.now }}</th></tr></thead>
+      <tbody>
+      {%- for p in m.phd -%}
+      <tr><td class="y">{{ p.graduated }}</td><td>{% if p.url %}<a href="{{ p.url }}">{{ p[L] }}</a>{% else %}{{ p[L] }}{% endif %} <span class="o">{{ p[O] }}</span></td><td>{{ p[pk] }}</td></tr>
+      {%- endfor -%}
+      </tbody>
+    </table>
+    <h2>{{ t.ms }} <span class="count">{{ m.ms | size }}</span></h2>
+    <ul class="people tight">{% for p in m.ms %}<li><span class="nm">{{ p[L] }}</span><span class="o">{{ p[O] }}</span><span class="y">{{ p.graduated }}</span></li>{% endfor %}</ul>
+    <details class="mis">
+      <summary>{{ t.mis }} ({{ m.mis | size }})</summary>
+      <ul class="plain">
+      {%- for p in m.mis -%}
+      <li><b>{{ p.ko }}</b> · {{ p.cohort }}{% if L == "ko" %}기{% else %}th cohort{% endif %}{% if p.term %} · {{ p.term }}{% endif %}<br><span class="o">“{{ p.thesis }}”</span></li>
+      {%- endfor -%}
+      </ul>
+    </details>
+  </div>
+</section>

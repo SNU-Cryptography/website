@@ -1,0 +1,4 @@
+{%- assign tt = site.data.i18n[page.lang] -%}
+{%- assign mdout = include.text | replace: "PLAN_URL", site.data.site.apply.plan_url | markdownify -%}
+{%- assign badge = '<span class="tr">' | append: tt.translated | append: '</span>' -%}
+{{ mdout | replace: "(번역) ", badge | replace: "(Translated) ", badge }}

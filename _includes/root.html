@@ -1,0 +1,1 @@
+{%- assign parts = page.url | split: "/" -%}{%- assign depth = parts | size | minus: 2 -%}{%- assign root = "" -%}{%- if depth > 0 -%}{%- for i in (1..depth) -%}{%- assign root = root | append: "../" -%}{%- endfor -%}{%- endif -%}

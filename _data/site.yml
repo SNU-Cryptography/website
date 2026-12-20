@@ -1,0 +1,133 @@
+# 연구실 소개, 교수님 소개, 지원 안내, CKKS 커리큘럼 글.
+# ko는 한국어 페이지, en은 영어 페이지에 나옵니다. 마크다운을 쓸 수 있습니다.
+# 연구실 소개와 연구 분야 글은 지금 사이트의 글을 짧게 다듬은 것입니다.
+# "(번역)" 표시가 있는 글은 원래 사이트에 한 언어로만 있어 번역한 초안입니다. 검토 후 표시를 지워 주세요.
+
+contact:
+  address_ko: 서울특별시 관악구 관악로 1 서울대학교 27동 404호
+  address_en: Bldg. 27, Room 404, SNU, 1 Gwanak-ro, Gwanak-gu, Seoul 08826, Korea
+  phone: +82-2-880-6272
+  fax: +82-2-887-4694
+  email: jhcheon (at) snu.ac.kr
+  office_ko: 27동 404호
+  office_en: Building 27, Room 404
+
+professor:
+  photo: cheon.jpg   # assets/ 아래 파일
+  ko: 천정희
+  en: Jung Hee Cheon
+  title_ko: 서울대학교 수리과학부 교수
+  title_en: Professor, Department of Mathematical Sciences, Seoul National University
+  links:
+  - { title: DBLP, url: "https://dblp.org/pid/64/5207.html" }
+  - { title: Google Scholar, url: "https://scholar.google.com/citations?user=KlTc3U4AAAAJ" }
+  - { title: Wikipedia, url: "https://en.wikipedia.org/wiki/Jung_Hee_Cheon" }
+  - { title: CryptoLab, url: "https://www.cryptolab.co.kr/en/home/" }
+  interests_ko: [완전동형암호, 격자 기반 암호, 격자 축소 알고리즘, 소인수분해와 이산로그]
+  interests_en: [Fully Homomorphic Encryption, Lattice-based Cryptography, Lattice Reduction Algorithm, Integer Factorization & Discrete Logarithm]
+  bio_en: |
+    Jung Hee Cheon is a professor of mathematics and previously served as the director of IMDARC (the Center for Industrial Mathematics) in Seoul National University. He received his Ph.D. degrees in mathematics from KAIST and is working on computational number theory, cryptology, and information security.
+
+    He served as a program committee member of Crypto/Eurocrypt and was a program co-chair of ANTS XI, Asiacrypt 2015-2016, MathCrypt 2018-2021, and PQCrypto 2021-2022. He is one of two invited speakers in Asiacrypt 2020. He is an associate editor of "Design, Codes and Cryptography", "Journal of Communication Network", and "Journal of Cryptology" that is the flagship journal in cryptology.
+
+    He is a co-inventor of braid cryptography and approximate homomorphic encryption HEaaN. He received a best paper award in Asiacrypt 2008 and Eurocrypt 2015, and was selected as Scientist of the month by the Korean government in 2018 and won the POSCO science prize in 2019 and the PKC Test-of-Time award in 2021. He received the Korean Order of Service Merit (Green Stripes, 2022) and is a member of the Korean Academy of Science and Technology. He is appointed as a fellow of IACR in 2023.
+  bio_ko: |
+    (번역) 천정희 교수는 서울대학교 수리과학부 교수로, 산업수학센터(IMDARC) 센터장을 지냈습니다. KAIST에서 수학 박사 학위를 받았으며 계산 정수론, 암호학, 정보보호를 연구합니다.
+
+    Crypto와 Eurocrypt의 프로그램 위원을 지냈고, ANTS XI, Asiacrypt 2015-2016, MathCrypt 2018-2021, PQCrypto 2021-2022의 공동 프로그램 위원장을 맡았습니다. Asiacrypt 2020의 초청 연사 두 명 중 한 명이었습니다. 암호학 대표 학술지인 Journal of Cryptology와 Design, Codes and Cryptography, Journal of Communication Network의 부편집장입니다.
+
+    땋임(braid) 암호와 근사 동형암호 HEaaN의 공동 발명자입니다. Asiacrypt 2008과 Eurocrypt 2015 최우수 논문상을 받았고, 2018년 이달의 과학기술인, 2019년 포스코청암상(과학상), 2021년 PKC Test-of-Time 상을 받았습니다. 2022년 근정포장을 받았으며 한국과학기술한림원 정회원입니다. 2023년 IACR 펠로우로 선정되었습니다.
+
+about:
+  ko: |
+    우리 연구실은 암호학적 난제를 분석하고, 차세대 암호를 설계하고 활용합니다. 동형암호와 양자내성암호를 중심으로 매년 주요 암호학회와 저널에 논문을 발표합니다.
+  en: |
+    (Translated) We analyze hard problems in cryptography and design and apply next-generation cryptosystems. Our focus is homomorphic encryption and post-quantum cryptography, and we publish at the major cryptography conferences and journals every year.
+  closing_ko: |
+    구성원은 국내외 학회, 인턴십, 방문 연구, 세미나에 참여할 수 있고, 졸업생은 학계와 산업계에서 연구를 이어가고 있습니다.
+  closing_en: |
+    (Translated) Members attend conferences, internships, research visits and seminars in Korea and abroad. Our alumni continue research in academia and industry.
+
+research:
+- key: fhe
+  ko: 동형암호
+  en: Homomorphic Encryption
+  body_ko: |
+    암호화된 데이터를 해독하지 않고 그대로 연산하는 암호입니다. 우리 연구실이 2017년 개발한 실수 연산 동형암호 CKKS는 SEAL, HElib, OpenFHE, Lattigo 등 대부분의 동형암호 라이브러리에 구현되어 있습니다.
+  body_en: |
+    (Translated) Encryption that lets you compute on encrypted data without decrypting it. CKKS, the real-number scheme our lab developed in 2017, is implemented in most homomorphic encryption libraries, including SEAL, HElib, OpenFHE and Lattigo.
+- key: pqc
+  ko: 양자내성암호
+  en: Post-Quantum Cryptography
+  body_ko: |
+    양자컴퓨터로도 깨지지 않는 암호입니다. NIST와 한국에서 표준화가 진행 중이며, 우리 연구실은 Lizard, RLizard, SMAUG, HAETAE 등을 설계했습니다.
+  body_en: |
+    (Translated) Cryptography that stays secure against quantum computers. Standardization is under way at NIST and in Korea, and our lab has designed Lizard, RLizard, SMAUG and HAETAE.
+
+apply:
+  contacts:
+  - { role_ko: 천정희 교수님, role_en: Prof. Jung Hee Cheon, email: jhcheon@snu.ac.kr }
+  - { role_ko: 연구실 랩장 (김태성), role_en: Lab manager (Taeseong Kim), email: kts1023@snu.ac.kr }
+  - { role_ko: 인턴 관리 (김태성), role_en: Intern coordinator (Taeseong Kim), email: kts1023@snu.ac.kr }
+  form_url: https://docs.google.com/document/d/1B5GX1hVZqRikZz7xAJh1NUbBchr7Fr-s0TbFMhUvyrU/edit?usp=sharing
+  program_url: https://sites.google.com/view/2024summer-crypto-internship/home
+  plan_url: https://docs.google.com/document/d/1OK7-W407ZuiH0eMZfTlhaCxXyFJLeleE/edit?usp=drive_link
+  tracks:
+  - ko: 대학원생 전공 탐색 인턴
+    en: Graduate students — major exploration internship
+    when_ko: 매년 6월, 12월 모집
+    when_en: Recruiting every June and December
+    body_ko: |
+      - 대학원 시책에 따라 자격고사 통과 전에도 지원할 수 있습니다.
+      - 연구실에 들어오기 전 연구실 생활을 미리 체험해 볼 수 있습니다. 인턴으로 활동하면서 서로 잘 맞는지 확인하는 시간을 갖기를 권합니다.
+      - 연구실 소개와 동형암호 공부를 하며, 아래 CKKS 커리큘럼을 진행합니다.
+      - 연구실이 추천하는 [표준 이수표](PLAN_URL)가 있습니다.
+    body_en: |
+      - (Translated) Under the graduate school's policy, you may apply before passing the qualifying exam.
+      - You get to experience lab life before joining. We encourage using the internship to check whether the lab is a good fit for both sides.
+      - You will learn about the lab and study homomorphic encryption, following the CKKS curriculum below.
+      - The lab recommends a [standard course plan](PLAN_URL).
+  - ko: 학부생 연구 인턴
+    en: Undergraduates — research internship
+    when_ko: 매년 1월 봄학기 모집 (수리과학부 홈페이지 공지 참조)
+    when_en: Recruiting every January for the spring term (see the department announcements)
+    body_ko: |
+      - 1~2월에 CKKS 커리큘럼을 진행하고, 그 뒤에는 멘토 조교와 함께 주제별 심화 연구를 합니다.
+      - 면접과 시험으로 선발하며, 인턴 기간 동안 완성된 논문 한 편을 쓰는 것이 목표입니다.
+      - 주제는 해마다 조금씩 달라지며 수리과학부 홈페이지에 공지됩니다.
+    body_en: |
+      - (Translated) In January and February you follow the CKKS curriculum, then work on an advanced topic with a mentor TA.
+      - Students are selected by interview and exam. The goal is to complete one paper during the internship.
+      - Topics change slightly every year and are announced on the department website.
+
+curriculum:
+  url: https://ckks.org/
+  note_ko: 연구실에서 중점적으로 연구하는 동형암호 CKKS 스킴의 전반적인 연구와 최신 동향을 공부합니다. 상황에 따라 커리큘럼이 조금씩 달라질 수 있습니다.
+  note_en: (Translated) Interns study the CKKS homomorphic encryption scheme, the lab's main focus, from the basics to recent research. The curriculum may change slightly from year to year.
+  parts:
+  - title: Basic CKKS
+    items:
+    - { t: CKKS Scheme, l: [2016/421] }
+    - { t: CKKS Bootstrapping, l: [2018/153, 2018/1043] }
+    - { t: Residue Number System (RNS) Variant CKKS, l: [2018/931] }
+    - { t: Advanced RNS-CKKS, l: [2019/688] }
+  - title: CKKS Applications
+    items:
+    - { t: Matrix Multiplication, l: [2018/1041, 2024/1284, 2025/448] }
+    - { t: Logistic Regression, l: [2018/254] }
+    - { t: Large Language Model, l: ["arxiv:2410.02486"] }
+  - title: Polynomial Approximation
+    items:
+    - { t: Comparison, l: [2019/1234] }
+    - { t: Domain Extension Functions, l: [2022/280] }
+    - { t: SoftMax, l: ["arxiv:2410.11184"] }
+    - { t: Look Up Table, l: [2024/087] }
+  - title: Recent Research
+    items:
+    - { t: META-BTS, l: [2022/1167] }
+    - { t: HERMES, l: [2023/1244] }
+    - { t: Tuple CKKS, l: [2023/1788] }
+    - { t: Grafting, l: [2024/1014] }
+  - title: Introduction to FHE
+    items:
+    - { t: FHE Survey, l: [2022/1602] }

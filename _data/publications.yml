@@ -1,0 +1,840 @@
+# 논문 목록 (최신순). 새 논문은 맨 위에 항목 하나를 더하면 됩니다.
+# 번호는 자동으로 매겨지므로 적지 않습니다.
+#
+# - title: 제목
+#   authors: 저자 (쉼표로 구분)
+#   venue: 학회 또는 저널
+#   year: 연도
+#   url: 링크 (없으면 줄을 지움)
+#
+# year_inferred: true 인 항목은 원래 사이트에 연도가 없어 앞뒤 논문으로 추정한 것입니다. 확인 후 지워 주세요.
+
+- title: Fast Batch Bootstrapping in CKKS
+  authors: Jung Hee Cheon, Minsik Kang, Junho Lee
+  venue: ASIACRYPT 2026
+  year: 2026
+- title: Private Embedding Lookup with Encrypted Compact Queries under Fully Homomorphic Encryption
+  authors: Jung Hee Cheon, Daehyun Jang, Jaehee Kang, Hanee Rhee
+  venue: PETS 2027
+  year: 2027
+  url: https://arxiv.org/abs/2606.03191
+- title: Multi-Party Homomorphic Encryption with Dynamicity and Ciphertext Reusability
+  authors: Jung Hee Cheon, Hyeongmin Choe, Seunghong Kim, Yongdong Yeo
+  venue: IACR Communications in Cryptology 2026
+  year: 2026
+  url: https://eprint.iacr.org/2025/581
+- title: Fast Batch Matrix Multiplication in Ciphertexts
+  authors: Jung Hee Cheon, Minsik Kang, Junho Lee
+  venue: CRYPTO 2026
+  year: 2026
+- title: 'Towards Lightweight CKKS: On Client Cost Efficiency'
+  authors: Jung Hee Cheon, Minsik Kang, Jai Hyun Park
+  venue: ACM AsiaCCS 2026
+  year: 2026
+  url: https://eprint.iacr.org/2025/720
+- title: Cryptanalysis on Lightweight Verifiable Homomorphic Encryption
+  authors: Jung Hee Cheon, Daehyun Jang
+  venue: ASIACRYPT 2025
+  year: 2025
+  url: https://eprint.iacr.org/2025/1890
+- title: 'Grafting: Decoupled Scale Factors and Modulus in RNS-CKKS'
+  authors: Jung Hee Cheon, Hyeongmin Choe, Minsik Kang, Jaehyung Kim, Seonghak Kim, Johannes Mono, Taeyeong Noh
+  venue: ACM CCS 2025
+  year: 2025
+  url: https://eprint.iacr.org/2024/1014
+- title: 'High-Throughput AES Transciphering using CKKS: Less than 1ms'
+  authors: Youngjin Bae, Jung Hee Cheon, Minsik Kang, Taeseong Kim
+  venue: WAHC 2025
+  year: 2025
+  url: https://eprint.iacr.org/2025/1865
+- title: 'OverModRaise: Reducing Modulus Consumption of CKKS Bootstrapping'
+  authors: Jung Hee Cheon, Jihwan Kim, Yongdong Yeo
+  venue: IACR Communications in Cryptology, Vol. 2, No. 3, 2025
+  year: 2025
+  url: https://eprint.iacr.org/2025/1298
+- title: Encryption-Friendly LLM Architecture
+  authors: Donghwan Rho, Taeseong Kim, Minje Park, Jung Woo Kim, Hyunsik Chae, Jung Hee Cheon, Ernest K Ryu
+  venue: ICLR 2025
+  year: 2025
+  url: https://arxiv.org/abs/2410.02486
+- title: 'SMAUG (-T), Revisited: Timing-Secure, More Compact, Less Failure'
+  authors: Jung Hee Cheon, Hyeongmin Choe, Jungjoo Seo, Hyoeun Seong
+  venue: IEEE Access
+  year: 2025
+  url: https://ieeexplore.ieee.org/abstract/document/10776768
+  year_inferred: true
+- title: Improved universal thresholdizer from iterative shamir secret sharing
+  authors: Jung Hee Cheon, Wonhee Cho, Jiseung Kim
+  venue: Journal of Cryptology, Vol. 38, No. 15, 2025
+  year: 2025
+  url: https://eprint.iacr.org/2023/545
+- title: Batch Inference on Deep Convolutional Neural Networks With Fully Homomorphic Encryption Using Channel-By-Channel Convolutions
+  authors: Jung Hee Cheon, Minsik Kang, Taeseong Kim, Junyoung Jung, Yongdong Yeo
+  venue: IEEE Transactions on Dependable and Secure Computing, Vol. 22, No. 2, pp. 1674-1685, 2025
+  year: 2025
+  url: https://ieeexplore.ieee.org/document/10654756
+- title: Attacks Against the IND-CPA^D Security of Exact FHE Schemes
+  authors: Jung Hee Cheon, Hyeongmin Choe, Alain Passelègue, Damien Stehlé, Elias Suvanto
+  venue: ACM CCS 2024
+  year: 2024
+  url: https://eprint.iacr.org/2024/127
+- title: 'NeuJeans: Private Neural Network Inference with Joint Optimization of Convolution and FHE Bootstrapping'
+  authors: Jae Hyung Ju, Jaiyoung Park, Jongmin Kim, Minsik Kang, Donghwan Kim, Jung Hee Cheon, Jung Ho Ahn
+  venue: ACM CCS 2024
+  year: 2024
+  url: https://arxiv.org/abs/2312.04356
+- title: Finding Highly Similar Regions of Genomic Sequences Through Homomorphic Encryption
+  authors: Magsarjav Bataa, Siwoo Song, Kunsoo Park, Miran Kim, Jung Hee Cheon, Sun Kim
+  venue: Journal of Computational Biology. Vol. 31, No. 3, pp. 197-212. 2024
+  year: 2024
+  url: https://www.liebertpub.com/doi/full/10.1089/cmb.2023.0050
+- title: 'HAETAE: Shorter Lattice-Based Fiat-Shamir Signatures'
+  authors: Jung Hee Cheon, Hyeongmin Choe, Julien Devevey, Tim Güneysu, Dongyeon Hong, Markus Krausz, Georg Land, Marc Möller, Damien Stehlé, MinJune Yi
+  venue: IACR Transactions on Cryptographic Hardware and Embedded Systems. Vol. 2024, No. 3, pp. 25-75. 2024
+  year: 2024
+  url: https://tches.iacr.org/index.php/TCHES/article/view/11669
+- title: 'HEaaN-STAT: A Privacy-Preserving Statistical Analysis Toolkit for Large-Scale Numerical, Ordinal, and Categorical Data'
+  authors: Younho Lee, Jinyeong Seo, Yujin Nam, Jiseok Chae, Jung Hee Cheon
+  venue: IEEE Transactions on Dependable and Secure Computing. Vol. 21, No. 3, pp. 1224-1241. 2024
+  year: 2024
+  url: https://ieeexplore.ieee.org/document/10123977
+- title: 'Plaintext-Ciphertext Matrix Multiplication and FHE Bootstrapping: Fast and Fused'
+  authors: Youngjin Bae, Jung Hee Cheon, Guillaume Hanrot, Jai Hyun Park, Damien Stehlé
+  venue: CRYPTO 2024
+  year: 2024
+  url: https://link.springer.com/chapter/10.1007/978-3-031-68382-4_12
+- title: Bootstrapping Bits with CKKS
+  authors: Youngjin Bae, Jung Hee Cheon, Jaehyung Kim, Damien Stehlé
+  venue: EUROCRYPT 2024
+  year: 2024
+  url: https://link.springer.com/chapter/10.1007/978-3-031-58723-8_4
+- title: Privacy-Preserving Embedding via Look-up Table Evaluation with Fully Homomorphic Encryption
+  authors: Jaeyun Kim, Saerom Park, Joohee Lee, Jung Hee Cheon
+  venue: ICML 2024
+  year: 2024
+  url: https://openreview.net/forum?id=apxON2uH4N
+- title: Homomorphic Multiple Precision Multiplication for CKKS and Reduced Modulus Consumption
+  authors: Jung Hee Cheon, Wonhee Cho, Jaehyung Kim, Damien Stehlé
+  venue: ACM CCS 2023
+  year: 2023
+- title: 'HERMES: Efficient Ring Packing Using MLWE Ciphertexts and Application to Transciphering'
+  authors: Youngjin Bae, Jung Hee Cheon, Jaehyung Kim, Jai Hyun Park, Damien Stehlé
+  venue: CRYPTO 2023
+  year: 2023
+  url: https://link.springer.com/chapter/10.1007/978-3-031-38551-3_2
+- title: 'SMAUG: Pushing Lattice-Based Key Encapsulation Mechanisms to the Limits'
+  authors: Jung Hee Cheon, Hyeongmin Choe, Dongyeon Hong, MinJune Yi
+  venue: SAC 2023
+  year: 2023
+  url: https://link.springer.com/chapter/10.1007/978-3-031-53368-6_7
+- title: 'High-precision RNS-CKKS on fixed but smaller word-size architectures: theory and application'
+  authors: Rashmi Agrawal, Jung Ho Ahn, Flavio Bergamaschi, Ro Cammarota, Jung Hee Cheon, Fillipe D. M. de Souza, Huijing Gong, Minsik Kang, Duhyeong Kim, Jongmin Kim, Hubert de Lassus, Jai Hyun Park, Michael
+    Steiner, Wen Wang
+  venue: WAHC 2023
+  year: 2023
+  url: https://dl.acm.org/doi/10.1145/3605759.3625257
+- title: Interactive Proofs for Rounding Arithmetic
+  authors: Shuo Chen, Jung Hee Cheon, Dongwoo Kim, Daejun Park
+  venue: IEEE Access
+  year: 2022
+  url: https://ieeexplore.ieee.org/document/9954370
+  year_inferred: true
+- title: 'Meta-BTS: Bootstrapping Precision Beyond the Limit'
+  authors: Youngjin Bae, Jung Hee Cheon, Wonhee Cho, Jaehyung Kim, Taekyung Kim
+  venue: ACM CCS, 2022
+  year: 2022
+  url: https://dl.acm.org/doi/10.1145/3548606.3560696
+- title: Efficient Homomorphic Evaluation on Large Intervals
+  authors: Jung Hee Cheon, Wootae Kim, Jai Hyun Park
+  venue: IEEE Transactions on Information Forensics and Security, 2022
+  year: 2022
+  url: https://ieeexplore.ieee.org/abstract/document/9813691
+- title: Privacy-Preserving Text Classification on BERT Embeddings with Homomorphic Encryption
+  authors: Garam Lee, Minsoo Kim, Jai Hyun Park, Seung-won Hwang, Jung Hee Cheon
+  venue: NAACL, 2022
+  year: 2022
+  url: https://aclanthology.org/2022.naacl-main.231/
+- title: 'Adventures in crypto dark matter: attacks, fixes and analysis for weak pseudorandom functions'
+  authors: Jung Hee Cheon, Wonhee Cho, Jeong Han Kim, Jiseung Kim
+  venue: Designs, Codes and Cryptography, 2022
+  year: 2022
+  url: https://link.springer.com/article/10.1007/s10623-022-01071-x
+- title: Efficient verifiable computation over quotient polynomial rings
+  authors: Jai Hyun Park, Jung Hee Cheon, Dongwoo Kim
+  venue: International Journal of Information Security, 2022
+  year: 2022
+  url: https://link.springer.com/article/10.1007/s10207-022-00590-x
+- title: Secure tumor classification by shallow neural network using homomorphic encryption
+  authors: Seungwan Hong, Jai Hyun Park, Wonhee Cho, Hyeongmin Choe, Jung Hee Cheon
+  venue: BMC Genomics, 2022
+  year: 2022
+  url: https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-022-08469-w
+- title: Privacy-Preserving Deep Sequential Model with Matrix Homomorphic Encryption
+  authors: Jaehee Jang, Younho Lee, Andrey Kim, Byunggook Na, Donggeon Yhee, ByunghanLee, Jung Hee Cheon, Sungroh Yoon
+  venue: ASIACCS 2022
+  year: 2022
+  url: https://dl.acm.org/doi/10.1145/3488932.3523253
+- title: Lattice-Based Secure Biometric Authentication for Hamming Distance
+  authors: Jung Hee Cheon, Dongwoo Kim, Duhyeong Kim, Joohee Lee, Junbum Shin, Yongsoo Song
+  venue: Australasian Conference on Information Security and Privacy, pp.653-672, 2021
+  year: 2021
+  url: https://link.springer.com/chapter/10.1007/978-3-030-90567-5_33
+- title: Ultrafast homomorphic encryption models enable secure outsourcing of genotype imputation
+  authors: Miran Kim, Arif Ozgun Harmanci, Jean-Philippe Bossuat, Sergiu Carpov, Jung Hee Cheon et al
+  venue: Cell Systems, 2021
+  year: 2021
+  url: https://www.sciencedirect.com/science/article/pii/S240547122100288X
+- title: 'MHz2k: MPC from HE over Z2^k with New Packing, Simpler Reshare, and Better ZKP'
+  authors: Jung Hee Cheon, Dongwoo Kim, Keewoo Lee
+  venue: Annual International Cryptology Conference, 2021
+  year: 2021
+  url: https://dl.acm.org/doi/abs/10.1007/978-3-030-84245-1_15
+- title: Accelerating Fully Homomorphic Encryption Through Architecture-Centric Analysis and Optimization
+  authors: Wonkyung Jung, Eojin Lee, Sangpyo Kim, Jongmin Kim, Namhoon Kim, Keewoo Lee, Chohong Min, Jung Hee Cheon, Jung Ho Ahn
+  venue: IEEE Access
+  year: 2021
+  url: https://ieeexplore.ieee.org/document/9481143
+  year_inferred: true
+- title: Homomorphic Encryption as a secure PHM outsourcing solution for small and medium manufacturing enterprise
+  authors: Ha Eun David Kang, Duhyeong Kim, Sangwoon Kim, David Donghyun Kim, Jung Hee Cheon, Brian W Anthony
+  venue: Journal of Manufacturing Systems, 2021
+  year: 2021
+  url: https://www.sciencedirect.com/science/article/pii/S0278612521001254
+- title: Accelerating Fully Homomorphic Encryption Through Microarchitecture-Aware Analysis and Optimization
+  authors: Wonkyung Jung, Eojin Lee, Sangpyo Kim, Namhoon Kim, Keewoo Lee, Chohong Min, Jung Hee Cheon, Jung Ho Ahn
+  venue: 2021 IEEE International Symposium on Performance Analysis of Systems and Software, pp.237-239, 2021
+  year: 2021
+  url: https://ieeexplore.ieee.org/document/9408190
+- title: Editor’s Preface for the Second Annual MathCrypt Proceedings Volume
+  authors: Jung Hee Cheon, Kristin Lauter, Yongsoo Song
+  venue: Journal of Mathematical Cryptology, Vol. 15, No. 1, pp.1-3, 2021
+  year: 2021
+  url: https://www.degruyter.com/document/doi/10.1515/jmc-2020-0170/html
+- title: 'Adventures in Crypto Dark Matter: Attacks and Fixes for Weak Pseudorandom Functions.'
+  authors: Jung Hee Cheon, Wonhee Cho, Jeong Han Kim, Jiseung Kim
+  venue: Public Key Cryptography, pp.739-760, 2021
+  year: 2021
+  url: https://dl.acm.org/doi/abs/10.1007/978-3-030-75248-4_26
+- title: Homomorphic Computation of Local Alignment
+  authors: Magsarjav Bataa, Siwoo Song, Kunsoo Park, Miran Kim, Jung Hee Cheon, Sun Kim
+  venue: 2020 IEEE International Conference on Bioinformatics and Biomedicine, 2020
+  year: 2020
+  url: https://ieeexplore.ieee.org/document/9313199
+- title: Authenticated Computation of Control Signal from Dynamic Controllers
+  authors: Jung Hee Cheon, Dongwoo Kim, Junsoo Kim, Seungbeom Lee, Hyungbo Shim
+  venue: 2020 59th IEEE Conference on Decision and Control, 2020
+  year: 2020
+  url: https://ieeexplore.ieee.org/document/9304150
+- title: Efficient homomorphic comparison methods with optimal complexity
+  authors: Jung Hee Cheon, Dongwoo Kim, Duhyeong Kim
+  venue: International Conference on the Theory and Application of Cryptology and Information Security, pp.221-256, 2020
+  year: 2020
+  url: https://link.springer.com/chapter/10.1007/978-3-030-64834-3_8
+- title: 'How to securely collaborate on data: Decentralized threshold HE and secure key update'
+  authors: Eunkyung Kim, Jinhyuck Jeong, Hyojin Yoon, Younghyun Kim, Jihoon Cho, Jung Hee Cheon
+  venue: IEEE Access
+  year: 2020
+  url: https://ieeexplore.ieee.org/document/9223642
+  year_inferred: true
+- title: Privacy-preserving approximate GWAS computation based on homomorphic encryption
+  authors: Duhyeong Kim, Yongha Son, Dongwoo Kim, Andrey Kim, Seungwan Hong, Jung Hee Cheon
+  venue: BMC Medical Genomics, Vol. 13, No. 7, pp.1-12, 2020
+  year: 2020
+  url: https://bmcmedgenomics.biomedcentral.com/articles/10.1186/s12920-020-0722-1
+- title: Hardware architecture of a number theoretic transform for a bootstrappable RNS-based homomorpic encryption scheme
+  authors: Sunwoong Kim, Keewoo Lee, Wonhee Cho, Yujin Nam, Jung Hee Cheon, Rob A Rutenbar
+  venue: 2020 IEEE 28th Annual International Symposium on Field-Programmable Custom Computing Machines, pp.56-64, 2020
+  year: 2020
+  url: https://ieeexplore.ieee.org/document/9114594
+- title: HE-friendly algorithm for privacy-preserving SVM training
+  authors: Saerom Park, Junyoung Byun, Joohee Lee, Jung Hee Cheon, Jaewook Lee
+  venue: IEEE Access
+  year: 2020
+  url: https://ieeexplore.ieee.org/document/9040596
+  year_inferred: true
+- title: Preface to the First Annual MathCrypt Proceedings Volume
+  authors: Jung Hee Cheon, Kristin Lauter, Donggeon Yhee
+  venue: Journal of Mathematical Cryptology, Vol. 14, No. 1, pp.1-4, 2020
+  year: 2020
+  url: https://www.degruyter.com/document/doi/10.1515/jmc-2020-0060/html
+- title: Algorithms for CRT-variant of approximate greatest common divisor problem
+  authors: Jung Hee Cheon, Wonhee Cho, Minki Hhan, Jiseung Kim, Changmin Lee
+  venue: Journal of Mathematical Cryptology, Vol.14, No. 1, pp.397-413, 2020
+  year: 2020
+  url: https://www.degruyter.com/document/doi/10.1515/jmc-2019-0031/html?lang=en&srsltid=AfmBOop9oNn13Dv1_vPKsWEecEaOt7Y97dXhd7nOYidZ3VgqDzlBPYRi
+- title: FPGA-based Accelerators of Fully Pipelined Modular Multipliers for Homomorphic Encryption
+  authors: Sunwoong Kim, Keewoo Lee, Wonhee Cho, Jung Hee Cheon, Rob A Rutenbar
+  venue: 2019 International Conference on ReConFigurable Computing and FPGAs, pp.1-8, 2019
+  year: 2019
+  url: https://ieeexplore.ieee.org/document/8994793
+- title: Numerical method for comparison on homomorphically encrypted numbers
+  authors: Jung Hee Cheon, Dongwoo Kim, Duhyeong Kim, Hun Hee Lee, Keewoo Lee
+  venue: International Conference on the Theory and Application of Cryptology and Information Security, pp.415-445, 2019
+  year: 2019
+  url: https://link.springer.com/chapter/10.1007/978-3-030-34621-8_15
+- title: Efficient Identity-Based Encryption from LWR
+  authors: Jung Hee Cheon, Haejin Cho, Jaewook Jung, Joohee Lee, Keewoo Lee
+  venue: International Conference on Information Security and Cryptology, pp.225-241, 2019
+  year: 2019
+  url: https://link.springer.com/chapter/10.1007/978-3-030-40921-0_14
+- title: Faster Bootstrapping of FHE over the Integers
+  authors: Jung Hee Cheon, Kyoohyung Han, Duhyeong Kim
+  venue: International Conference on Information Security and Cryptology, pp.242-259, 2019
+  year: 2019
+  url: https://link.springer.com/chapter/10.1007/978-3-030-40921-0_15
+- title: Revisiting the hybrid attack on sparse secret LWE and application to HE parameters
+  authors: Yongha Son and Jung Hee Cheon
+  venue: Proc. of ACM CCS 2019, pp.11-20, 2019
+  year: 2019
+  url: https://dl.acm.org/doi/abs/10.1145/3338469.3358941
+- title: 'Statistical Zeroizing Attack: Cryptanalysis of Candidates of BP Obfuscation over GGH15 Multilinear Map'
+  authors: Jung Hee Cheon and Wonhee Cho and Minki Hhan and Jiseung Kim and Changmin Lee
+  venue: CRYPTO 2019
+  year: 2019
+  url: https://link.springer.com/chapter/10.1007/978-3-030-26954-8_9
+- title: Improved Homomorphic Discrete Fourier Transforms and FHE Bootstrapping
+  authors: Jung Hee Cheon and Kyoohyung Han and Minki Hhan
+  venue: IEEE Access
+  year: 2019
+  url: http://ieeexplore.ieee.org/document/8701685
+  year_inferred: true
+- title: Faster Linear Transformations for HElib, revisited
+  authors: Jung Hee Cheon, Hyeongmin Choe, Donghwan Lee and Yongha Son
+  venue: IEEE Access
+  year: 2019
+  url: https://ieeexplore.ieee.org/document/8691744
+  year_inferred: true
+- title: 'RLizard: Post-Quantum Key Encapsulation Mechanism for IoT Devices'
+  authors: Joohee Lee, Duhyeong Kim, Hyungkyu Lee, Younho Lee, Jung Hee Cheon
+  venue: IEEE Access
+  year: 2019
+  url: https://ieeexplore.ieee.org/document/8555993
+  year_inferred: true
+- title: Cryptoanalysis on 'A round-optimal lattice-based blind signature scheme for cloud services
+  authors: Jung Hee Cheon, Jinhyuck Jeong and Ji Sun Shin
+  venue: Future Generation Comp. Syst. 95
+  year: 2019
+  url: https://www.sciencedirect.com/science/article/pii/S0167739X18317667
+  year_inferred: true
+- title: Security-preserving Support Vector Machine with Fully Homomorphic Encryption
+  authors: Saerom Park, Jaewook Lee, Jung Hee Cheon, Juhee Lee, Jaeyun Kim, Junyoung Byun
+  venue: AAAI 2019
+  year: 2019
+  url: http://ceur-ws.org/Vol-2301/paper_35.pdf
+- title: 'Toward a Secure Drone System: Flying With Real-Time Homomorphic Authenticated Encryption'
+  authors: Jung Hee Cheon, Kyoohyung Han, Seong-Min Hong, Hyoun Jin Kim, Junsoo Kim, Suseong Kim, Hosung Seo, Hyungbo Shim, Yongsoo Song
+  venue: IEEE Access
+  year: 2018
+  url: https://ieeexplore.ieee.org/abstract/document/8325268
+  year_inferred: true
+- title: Cryptanalysis on the HHSS Obfuscation Arising From Absence of Safeguards
+  authors: Jung Hee Cheon, Minki Hhan, Jiseung Kim, Changmin Lee
+  venue: IEEE Access
+  year: 2018
+  url: https://ieeexplore.ieee.org/document/8401690
+  year_inferred: true
+- title: Ensemble Method for Privacy-Preserving Logistic Regression Based on Homomorphic Encryption
+  authors: Jung Hee Cheon, Duhyeong Kim, Yongdai Kim, Yongsoo Song
+  venue: IEEE Access
+  year: 2018
+  url: https://ieeexplore.ieee.org/document/8444365
+  year_inferred: true
+- title: 'A Reusable Fuzzy Extractor with Practical Storage Size: Modifying Canetti et al.''s Construction'
+  authors: Jung Hee Cheon, Jinhyuck Jeong, Dongwoo Kim and Jongchan Lee
+  venue: ACISP 2018
+  year: 2018
+  url: https://link.springer.com/chapter/10.1007/978-3-319-93638-3_3
+- title: Need for Controllers Having Integer Coefficients in Homomorphically Encrypted Dynamic System
+  authors: Jung Hee Cheon, Kyoohyung Han, Hyuntae Kim, Junsoo Kim, Hyungbo Shim
+  venue: CDC 2018
+  year: 2018
+  url: https://ieeexplore.ieee.org/document/8619600
+- title: Cryptanalyses of Branching Program Obfuscations over GGH13 Multilinear Map from the NTRU Problem
+  authors: Jung Hee Cheon, Minki Hhan, Jiseung Kim, Changmin Lee
+  venue: CRYPTO 2018
+  year: 2018
+  url: https://link.springer.com/chapter/10.1007/978-3-319-96878-0_7
+- title: Bootstrapping for Approximate Homomorphic Encryption
+  authors: Jung Hee Cheon, Kyoohyung Han, Andrey Kim, Miran Kim and Yongsoo Song
+  venue: EUROCRYPT 2018
+  year: 2018
+  url: https://link.springer.com/chapter/10.1007/978-3-319-78381-9_14
+- title: Privacy-Preserving Computations of Predictive Medical Models with Minimax Approximation and Non-Adjacent Form
+  authors: Jung Hee Cheon, Jinhyuck Jeong, JooHee Lee and Keewoo Lee
+  venue: WAHC 2017
+  year: 2017
+  url: https://link.springer.com/chapter/10.1007/978-3-319-70278-0_4
+- title: Secure Searching of Biomarkers Using Hybrid Homomorphic Encryption Scheme
+  authors: Miran Kim, Yongsoo song and Jung Hee Cheon
+  venue: BMC Medical Informatics and Decision Making
+  year: 2017
+  url: https://bmcmedgenomics.biomedcentral.com/articles/10.1186/s12920-017-0280-3
+  year_inferred: true
+- title: Homomorphic Encryption for Arithmetic of Approximate Numbers
+  authors: Jung Hee Cheon, Andrey Kim, Miran Kim and Yongsoo Song
+  venue: Asiacrypt 2017
+  year: 2017
+  url: https://link.springer.com/chapter/10.1007/978-3-319-70694-8_15
+- title: 개인정보가 보호되는 동형암호기반 금융데이터분석
+  authors: 천정희, 어윤희, 김재윤
+  venue: 금융정보연구 제 7권 1호 pp.33-60
+  year: 2016
+  url: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002323600
+  year_inferred: true
+- title: White-box AES implementation revisited
+  authors: Chung Hun Baek, Jung Hee Cheon and Hyunsook Hong
+  venue: Journal of Communications and Networks, Vol. 18, No.1, pp 273-287, 2016
+  year: 2016
+  url: http://ieeexplore.ieee.org/document/7575794?reload=true
+- title: A Practical Post-Quantum Public-Key Cryptosystem Based on spLWE
+  authors: Jung Hee Cheon, Kyoo Hyung Han, Jinsu Kim, Changmin Lee and Yongha Son
+  venue: ICISC 2016
+  year: 2016
+  url: https://link.springer.com/chapter/10.1007/978-3-319-53177-9_3
+- title: An Efficient Affine Equivalence Algorithm for Multiple S-Boxes and a Structured Affine Layer
+  authors: Jung Hee Cheon, Hyunsook Hong, Joohee Lee and Jooyoung Lee
+  venue: SAC 2016
+  year: 2016
+  url: https://link.springer.com/chapter/10.1007/978-3-319-69453-5_17
+- title: An algorithm for NTRU problems and cryptanalysis of the GGH multilinear map without a low-level encoding of zero
+  authors: Jung Hee Cheon, Jinhyuck Jeong and Changmin Lee
+  venue: ANTS 2016
+  year: 2016
+  url: https://www.cambridge.org/core/journals/lms-journal-of-computation-and-mathematics/article/an-algorithm-for-ntru-problems-and-cryptanalysis-of-the-ggh-multilinear-map-without-a-lowlevel-encoding-of-zero/230ECFEEE6AF4D8027FF3E13998D560C
+- title: Encrypting Controller using Fully Homomorphic Encryption for Security of Cyber-Physical Systems
+  authors: Junsoo Kim, Chanhwa Lee, Hyungbo Shim, Jung Hee Cheon, Andrey Kim, Miran Kim and Yongsoo Song
+  venue: IFAC, Vol. 49, Issue. 22, pp.175-180, 2016
+  year: 2016
+  url: https://www.sciencedirect.com/science/article/pii/S2405896316319796
+- title: Probability that the k-gcd of products of positive integers is B-friable
+  authors: Jung Hee Cheon and Duhyeong Kim
+  venue: Journal of Number Theory, Vol. 168, pp.72-80, 2016
+  year: 2016
+  url: https://www.sciencedirect.com/science/article/pii/S0022314X16300919
+- title: Cryptanalysis of the New CLT Multilinear Map over the Integers
+  authors: Jung Hee Cheon, Pierre-Alain Fouque, Changmin Lee, Brice Minaud and Hansol Ryu
+  venue: EUROCRYPT 2016
+  year: 2016
+  url: https://link.springer.com/chapter/10.1007/978-3-662-49890-3_20
+- title: The polynomial approximate common divisor problem and its application to the fully homomorphic encryption
+  authors: Jung Hee Cheon, Hyunsook Hong, Moon Sung Lee and Hansol Ryu
+  venue: Information Sciences, Vol. 326, pp.41-58, 2016
+  year: 2016
+  url: http://www.sciencedirect.com/science/article/pii/S0020025515005137
+- title: Computing Prime Divisors in an Interval
+  authors: Minkyu Kim and Jung Hee Cheon
+  venue: Mathematics of Computation, Vol. 84, pp. 339-354, 2015
+  year: 2015
+  url: http://www.ams.org/journals/mcom/2015-84-291/S0025-5718-2014-02840-8/
+- title: Fixed Argument Pairing Inversion on Elliptic Curves
+  authors: Sungwook Kim and Jung Hee Cheon
+  venue: Design, Codes and Cryptography, Vol. 77, No.1, pp. 143-152, 2015
+  year: 2015
+  url: http://link.springer.com/article/10.1007%2Fs10623-014-9993-x
+- title: Improved batch verification of signatures using generalized sparse exponents
+  authors: Jung Hee Cheon and Munkyu Lee
+  venue: Computer Standards and Interfaces, Vol. 40, pp. 42-52, 2015
+  year: 2015
+  url: http://www.sciencedirect.com/science/article/pii/S0920548915000124
+- title: Homomorphic Computation of Edit Distance
+  authors: Jung Hee Cheon, Miran Kim, Kristin E. Lauter
+  venue: Proc. of Financial Cryptography and Data Security, LNCS 8976, pp. 194-212, 2015
+  year: 2015
+  url: http://link.springer.com/chapter/10.1007%2F978-3-662-48051-9_15#page-1
+- title: Search-and-compute on Encrypted Data
+  authors: Jung Hee Cheon, Miran Kim, Myungsun Kim
+  venue: Proc. of Financial Cryptography and Data Security, LNCS 8976, pp. 142-159, 2015
+  year: 2015
+  url: http://link.springer.com/chapter/10.1007%2F978-3-662-48051-9_11#page-1
+- title: Cryptanalysis of the multilinear map over the integers
+  authors: Jung Hee Cheon, Kyuhyung Han, Changmin Lee, Hansol Ryu
+  venue: Proc. of EUROCRYPT 2015, LNCS 9056, pp. 3-12, 2015
+  year: 2015
+  url: http://link.springer.com/chapter/10.1007%2F978-3-662-46800-5_1
+- title: Fully Homomophic Encryption over the Integers Revisited
+  authors: Jung Hee Cheon, Damien Stehlé
+  venue: Proc. of EUROCRYPT 2015, LNCS 9056, pp. 513-536, 2015
+  year: 2015
+  url: https://link.springer.com/chapter/10.1007/978-3-662-46800-5_20
+- title: A Hybrid Scheme of Public-key Encryption and Somewhat Homomorphic Encryption
+  authors: Jinsu Kim, Jung Hee Cheon
+  venue: IEEE Transactions on Information Forensics and Security, Vol. 10, No. 5, pp. 1052-1063, 2015
+  year: 2015
+  url: http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=7029054
+- title: Static Analysis with Set-closure in Secrecy
+  authors: Woosuk Lee, Hyunsook Hong, Kwangkeun Yi, Jung Hee Cheon
+  venue: Proc. of SAS 2015, LNCS 9291, pp. 18-35, 2015
+  year: 2015
+  url: http://link.springer.com/chapter/10.1007%2F978-3-662-48288-9_2#page-1
+- title: CRT-based fully homomorphic encryption over the integers
+  authors: Jung Hee Cheon, Jinsu Kim, Moon Sung Lee, Aaram Yun
+  venue: Information Sciences, Vol. 310, pp. 149-162, 2015
+  year: 2015
+  url: http://www.sciencedirect.com/science/article/pii/S002002551500184X
+- title: 랜덤선형부호의 복호화 문제와 그의 암호학적 응용
+  authors: 김진수, 천정희
+  venue: 한국통신학회 학회지, Vol. 32, No. 6, pp. 30-38, 2015
+  year: 2015
+  url: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE06365170
+- title: Optimized Search-and-compute Circuits and Their Application to Query Evaluation on Encrypted Data
+  authors: Jung Hee Cheon, Miran Kim, Myungsun Kim
+  venue: IEEE Transactions on Information Forensics and Security, Vol. 11, No. 1, pp. 188-199, 2015
+  year: 2015
+  url: https://ieeexplore.ieee.org/document/7279139
+- title: Accelerating bootstrapping in FHEW using GPUs
+  authors: Moon Sung Lee, Yongje Lee, Jung Hee Cheon, Yunheung Paek
+  venue: Proc. of IEEE ASAP 2015, pp.128-135, 2015
+  year: 2015
+  url: http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=7245720
+- title: A Group Action on Z_p^t and the Generalized DLP with Auxiliary Inputs
+  authors: Jung Hee Cheon, Taechan Kim, Yong Su Song
+  venue: Proc. of SAC 2013, LNCS 8282, pp.121-135, 2014
+  year: 2014
+  url: https://link.springer.com/chapter/10.1007/978-3-662-43414-7_6
+- title: Analysis on a Generalized Algorithm for the Strong Discrete Logarithm Problem with Auxiliary Inputs
+  authors: Minkyu Kim, Jung Hee Cheon, In-Sok Lee
+  venue: Mathematics of Computation, Vol.83, No.288, pp. 1993-2004, 2014
+  year: 2014
+  url: https://www.ams.org/journals/mcom/2014-83-288/S0025-5718-2014-02813-5/home.html
+- title: Invertible Polynomial Representation for Private Set Operations
+  authors: Hyung Tae Lee, Hyunsook Hong, Jung Hee Cheon
+  venue: Proc. of ICISC 2013, LNCS 8565, 2013
+  year: 2013
+  url: https://link.springer.com/chapter/10.1007/978-3-319-12160-4_17
+- title: A New Additive Homomorphic Encryption based on the co-ACD Problem
+  authors: Jung Hee Cheon, Hyung Tae Lee, Jae Hong Seo
+  venue: Proc. of ACM CCS 2014, pp.287-298, 2014
+  year: 2014
+  url: http://dl.acm.org/citation.cfm?id=2660335
+- title: On the Final Exponentiation in the Tate Pairing Computations
+  authors: Taechan Kim, Sungwook Kim and Jung Hee Cheon
+  venue: IEEE Transactions on Information Theory, Vol. 59, No. 6, pp. 4033-4041, 2013
+  year: 2013
+  url: http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6451270
+- title: Batch Fully Homomorphic Encryption over the Integers
+  authors: Jung Hee Cheon, Jean-Sébastien Coron, Jinsu Kim, Moon Sung Lee, Tancrède Lepoint, Mehdi Tibouchi and Aaram Yun
+  venue: Proc. of Eurocrypt 2013, LNCS 7881, pp. 315-335, 2013
+  year: 2013
+  url: http://link.springer.com/chapter/10.1007/978-3-642-38348-9_20
+- title: Constant-Round Privacy Preserving Multiset Union
+  authors: Jeongdae Hong, Jung Woo Kim, Jihye Kim, Kunsoo Park and Jung Hee Cheon
+  venue: Bulletin of Korea Mathematical Society, Vol.50, No.6 pp. 1799-1816, 2013
+  year: 2013
+  url: http://eprint.iacr.org/2011/138
+- title: Compress multiple ciphertexts usingElGamal encryption schemes
+  authors: Myungsun Kim, Jihye Kim and Jung Hee Cheon
+  venue: Journal of Korean Mathematical Society, Vol. 50, No. 2, pp. 361-377, 2013
+  year: 2013
+  url: http://www.koreascience.or.kr/article/ArticleFullRecord.jsp?cn=DBSHBB_2013_v50n2_361
+- title: Private Over-Threshold Aggregation Protocols
+  authors: Myungsun Kim, Abedelaziz Mohaisen, Jung Hee Cheon and Yongdae Kim
+  venue: Proc. of ICISC 2012, LNCS 7618, pp. 472-486, 2012
+  year: 2012
+  url: https://link.springer.com/chapter/10.1007/978-3-642-37682-5_33
+- title: A Generalization of Agrawal et al.’s Protocol for n- partyprivate set intersection over dynamic datasets
+  authors: Myungsun Kim, Hyung Tae Lee and Jung Hee Cheon
+  venue: Journal of Internet Technology, Vol. 13, No. 6, pp. 909-917, 2012
+  year: 2012
+  url: http://www.airitilibrary.com/searchdetail.aspx?DocIDs=16079264-201212-201211280011-201211280011-909-917
+- title: Multi-party privacy-preserving set intersection with quasi-linear complexity
+  authors: Jung Hee Cheon, Stanislaw Jarecki and Jae Hong Seo
+  venue: Accepted for Publications in The Institute of Electronics information and Communication Engineers, 2012
+  year: 2012
+  url: https://www.jstage.jst.go.jp/article/transfun/E95.A/8/E95.A_1366/_article
+- title: Constant-Round Multi-party Private Set Union Using Reversed Laurent Series
+  authors: Jae Hong Seo, Jung Hee Cheon and Jonathan Katz
+  venue: Proc. of PKC 2012, LNCS 7293, pp. 398-412, 2012
+  year: 2012
+  url: https://link.springer.com/chapter/10.1007/978-3-642-30057-8_24
+- title: Beyond Limitation of the Prime-Order Groups, and Round Optimal Blind Signatures
+  authors: Jae Hong Seo and Jung Hee Cheon
+  venue: Proc. of TCC 2012, LNCS 7194, pp. 133-150, 2012
+  year: 2012
+  url: https://link.springer.com/chapter/10.1007/978-3-642-28914-9_8
+- title: Reducing RFID Reader Load with the Meet-in-the-Middle Strategy
+  authors: Jung Hee Cheon, Jeong Dae Hong and Gene Tsudik
+  venue: Journal of Communications and Networks, Vol. 14, No. 1, pp.10-14, 2012
+  year: 2012
+  url: https://ieeexplore.ieee.org/document/6184545
+- title: Mutual Private Set Intersection with Linear Complexity
+  authors: Myungsun Kim, Hyung Tae Lee and Jung Hee Cheon
+  venue: Proc. of WISA 2011, LNCS 7115, pp. 219-231, 2012
+  year: 2012
+  url: https://link.springer.com/chapter/10.1007/978-3-642-27890-7_18
+- title: Accelerating Pollard’s Rho Algorithm on Finite Fields
+  authors: Jung Hee Cheon, Minkyu Kim and Jin Hong
+  venue: Journal of Cryptology, Vol. 25, No. 2, pp. 195-242, 2012
+  year: 2012
+  url: https://link.springer.com/article/10.1007/s00145-010-9093-7
+- title: Correcting Errors in Private Keys Obtained from Cold Boot Attacks
+  authors: Hyung Tae Lee, HongTae Kim, Yoo-Jin Baek, and Jung Hee Cheon
+  venue: Proc. of ICISC 2011, LNCS 7259, pp.74-87, 2012
+  year: 2012
+  url: https://link.springer.com/chapter/10.1007/978-3-642-31912-9_6
+- title: A Secure Smart-Metering Protocol Over Power-Line Communication
+  authors: Sungwook Kim, Eun Young Kwon, Myungsun Kim, Jung Hee Cheon, Seong-ho Ju, Young-hoon Lim, and Moon-seok Choi
+  venue: IEEE Transaction on Power Delivery, Vol. 26, No. 4, pp. 2370-2379, 2011
+  year: 2011
+  url: http://ieeexplore.ieee.org/xpl/freeabs_all.jsp?arnumber=5951817&reason=concurrency
+- title: Fast Exponentiation Using Split Exponents
+  authors: Jung Hee Cheon, Stanislaw Jarecki, Taekyung Kwon and Mun-Kyu Lee
+  venue: IEEE Transaction on Information Theory, Vol. 57, No. 3, pp. 1816-1826, 2011
+  year: 2011
+  url: http://ieeexplore.ieee.org/xpl/freeabs_all.jsp?arnumber=5714254&reason=concurrency
+- title: Threshold signiture schemes for Elgamal variants
+  authors: Sungwook Kim, Jihye Kim, Jung Hee Cheon and Seong-ho Ju
+  venue: Computer Standards & Interfaces, Vol. 33, No. 4, pp. 432-437, 2011
+  year: 2011
+  url: http://www.sciencedirect.com/science/article/pii/S0920548911000092
+- title: On homomorphic Signatures for Network Coding
+  authors: A. Yun, Jung Hee Cheon, and Y. Kim
+  venue: IEEE Transaction on Computers, Vol. 59,NO. 9, pp. 1295-1296, 2011
+  year: 2011
+  url: http://ieeexplore.ieee.org/xpl/freeabs_all.jsp?arnumber=5441287&reason=concurrency
+- title: Metered Signatures - How to restrict the Signing Capability
+  authors: W. Kim, H. Yoon and Jung Hee Cheon
+  venue: Journal of Communications and Network, Vol. 12, No. 3, pp. 201-208, 2010
+  year: 2010
+  url: https://ieeexplore.ieee.org/document/6388447
+- title: Parameterized Splitting Systems for the Discrete Logarithm
+  authors: Sungwook Kim and Jung Hee Cheon
+  venue: IEEE Transaction on information Theory, Vol. 56, No. 5, pp. 2528-2535, 2010
+  year: 2010
+  url: https://ieeexplore.ieee.org/document/5452195
+- title: Discrete Logarithm Problems with Auxiliary Inputs
+  authors: Jung Hee Cheon
+  venue: Journal of Cryptology, Vol. 23, No. 3, pp.457-476, 2010
+  year: 2010
+  url: https://link.springer.com/article/10.1007/s00145-009-9047-0
+- title: A note on Self-bilinear Maps
+  authors: Jung Hee Cheon and Dong Hoon Lee
+  venue: Bulletin of KMS, Vol. 46, No. 2, pp.303-309, 2009
+  year: 2009
+  url: http://www.math.snu.ac.kr/~jhcheon/publications/2009/A%20note%20on%20Self-bilinear%20Maps(2009).pdf
+- title: Analysis of Privacy-Preserving Element Reduction of a Multiset
+  authors: Jae Hong Seo, Hyojin Yoon, Seongan Lim, Jun Hee Cheon, and Dowon Hong
+  venue: J. Korean Math. Soc. 46 (2009), No. 1, pp. 59-69, 2009
+  year: 2009
+  url: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001305072
+- title: Subset-Restricted Random Walks for Pollard rho Method on GF(p^m)
+  authors: M. Kim, J.Cheon, and J.Hong
+  venue: Proc.of PKC 2009, pp.54-67, 2009
+  year: 2009
+  url: https://link.springer.com/chapter/10.1007/978-3-642-00468-1_4
+- title: Speeding up Pollard Rho Method on Prime Fields
+  authors: J. Cheon, J. Hong, and M. Kim
+  venue: Proc. of Asiacrypt 2008, LNCS 5350, pp. 471-488, 2008
+  year: 2008
+  url: https://link.springer.com/chapter/10.1007/978-3-540-89255-7_29
+- title: Skipping, Cascade, and Combined Chain Schemes for Broadcast Encryption
+  authors: Jung Hee Cheon, Nam-Su Jho, Myung-Hwan Kim, and Eun Sun Yoo
+  venue: IEEE Transaction on Information Theory 54(11), pp. 5155-5171, 2008
+  year: 2008
+  url: https://ieeexplore.ieee.org/document/4655440
+- title: Multisignatures Secure under the Discrete Logarithm Assumption and a Generalized Forking Lemma
+  authors: Ali Zandi, Jung Hee Cheon, and Stanislaw Jarecki
+  venue: ACM CCS 2008, pp. 449-458, 2008
+  year: 2008
+  url: https://dl.acm.org/doi/10.1145/1455770.1455827
+- title: A Parameterized Splitting System and its Application to the Discrete Logarithm Problem with Low Hamming Weight Product Exponents
+  authors: S. Kim and J. Cheon
+  venue: Proc. of PKC 2008, LNCS 4939, pp. 328-343, 2008
+  year: 2008
+  url: https://link.springer.com/chapter/10.1007/978-3-540-78440-1_19
+- title: Analysis of Low Hamming Weight Product
+  authors: J. Cheon and H. Kim
+  venue: Discrete Applied Mathematics 156 (2008), pp. 2264-2269
+  year: 2008
+  url: https://www.sciencedirect.com/science/article/pii/S0166218X07004635
+- title: Provable Secure Timed-Release Public Key Encryption
+  authors: J. Cheon, N. Hopper, Y. Kim, and I. Osipkov
+  venue: ACM Transactions on Information and System Security(TISSEC), Vol 11, No. 2, Article No. 4 , 2008
+  year: 2008
+  url: https://dl.acm.org/doi/10.1145/1330332.1330336
+- title: Fast Batch Verification of Multiple signatures
+  authors: J. Cheon and J. Yi
+  venue: Proc. of PKC 2007, LNCS 4450, pp. 442-457, 2007
+  year: 2007
+  url: https://link.springer.com/chapter/10.1007/978-3-540-71677-8_29
+- title: 'Privacy Protection in PKIs: A Separation-of-Authority Approach'
+  authors: T. Kwon, J. Cheon, Y. Kim, and J. Lee
+  venue: Proc. of WISA 2006, LNCS 4298, pp. 297-311, 2006
+  year: 2006
+  url: https://link.springer.com/chapter/10.1007/978-3-540-71093-6_23
+- title: Security Analysis of the Strong Diffie-Hellman Problem
+  authors: J. Cheon
+  venue: Proc. of EUROCRYPT 2006, LNCS 4004, pp. 1-11, 2006
+  year: 2006
+  url: https://link.springer.com/chapter/10.1007/11761679_1
+- title: Time-Release and Key-Insulated Public Key Encryption
+  authors: J. Cheon, N. Hopper, Y. Kim, and I. Osipkov
+  venue: Proc. of FC 2006, LNCS 4107, pp. 191-205, 2006
+  year: 2006
+  url: https://link.springer.com/chapter/10.1007/11889663_17
+- title: Use of Sparse and/or Complex Exponents in Batch Verification of Exponentiations
+  authors: J. Cheon and D. Lee
+  venue: IEEE Transactions on Computers, Vol 55, No. 12, pp. 1536-1542, 2006(December 2006)
+  year: 2006
+  url: https://ieeexplore.ieee.org/document/1717386
+- title: Known-plaintext cryptanalysis of the Domingo-Ferrer algebraic privacy homomorphism scheme
+  authors: J. Cheon, W. Kim, and H. Nam
+  venue: Information Processing Letters, Vol. 97, Issue 3, pp. 118-123, 2006
+  year: 2006
+  url: https://www.sciencedirect.com/science/article/pii/S0020019005002802
+- title: Quadratic Equations from APN Power Functions
+  authors: J. Cheon and D. Lee
+  venue: IEICE Transactions on Fundamentals, Vol. E89-A, No. 1, pp. 19-27, 2006
+  year: 2006
+  url: https://dl.acm.org/doi/abs/10.1093/ietfec/e89-a.1.19
+- title: New Broadcast Encryption Scheme Using Tree-Based Circle
+  authors: N. Jho, E. Yoo, J. Cheon, and M. Kim
+  venue: Proc. of ACM DRM 2005, pp. 37-44, 2005
+  year: 2005
+  url: https://dl.acm.org/doi/10.1145/1102546.1102554
+- title: One-way Chain Based Broadcast Encryption Schemes
+  authors: N. Jho, J. Hwang, J. Cheon, M. Kim, D. Lee, and E. Yoo
+  venue: Proc. of EUROCRYPT 2005, LNCS 3494, pp. 559-574, 2005
+  year: 2005
+  url: https://link.springer.com/chapter/10.1007/11426639_33
+- title: Batch Verifications with ID-based signatures
+  authors: H. Yoon, J. Cheon, and Y. Kim
+  venue: Proc. of ICISC 2004, LNCS 3506, pp. 233-248, 2004
+  year: 2004
+  url: https://link.springer.com/chapter/10.1007/11496618_18
+- title: Efficient Broadcast Encryption using Multiple Interpolation Methods
+  authors: E. Yoo, N. Jho, J. Cheon, and M. Kim
+  venue: Proc. of ICISC 2004, LNCS 3506, pp. 87-103, 2004
+  year: 2004
+  url: https://link.springer.com/chapter/10.1007/11496618_8
+- title: Self-Reputation System in P2P Networks
+  authors: J. Cheon, N. Jho, W. Kim, I. Lee, and H. Yoon
+  venue: Proc. of WISA 2004, pp. 571-584, 2004
+  year: 2004
+- title: Resistance of S-Boxes against Algebraic Attacks
+  authors: J. Cheon and D. Lee
+  venue: Proc. of FSE 2004, LNCS 3017, pp. 83-94, 2004
+  year: 2004
+  url: https://link.springer.com/chapter/10.1007/978-3-540-25937-4_6
+- title: Taxonomy on Online Game Security
+  authors: J. Ki, J. Cheon, J. Kang, and D. Kim
+  venue: The Electronic Library, Vol. 22, No. 1, pp. 65-73, 2004
+  year: 2004
+- title: A Forward-Secure Blind Signature Scheme Based on the Strong RSA Assumption
+  authors: D. Duc, J. Cheon, and K. Kim
+  venue: Proc. of ICICS 2003, LNCS 2836, pp. 11-21, 2003
+  year: 2003
+  url: https://link.springer.com/chapter/10.1007/978-3-540-39927-8_2
+- title: A Polynomial Time Algorithm for the Braid Diffie-Hellman Conjugacy Problem
+  authors: J. Cheon, B. Jun
+  venue: Proc. of CRYPTO 2003, LNCS 2729, pp. 212-225, 2003
+  year: 2003
+  url: https://link.springer.com/chapter/10.1007/978-3-540-45146-4_13
+- title: 'An Analysis of Proxy Signature: Is a Secure Channel Necessary?'
+  authors: J. Lee, J. Cheon, and S. Kim
+  venue: Proc. of CT-RSA 2003, LNCS 2612, pp. 68-79, 2003
+  year: 2003
+  url: https://link.springer.com/chapter/10.1007/3-540-36563-x_5
+- title: An Identity-Based Signature from Gap Diffie-Hellman Groups
+  authors: J. Cha and J. cheon
+  venue: Proc. of PKC 2003, LNCS 2567, pp. 18-30, 2003
+  year: 2003
+  url: https://link.springer.com/chapter/10.1007/3-540-36288-6_2
+- title: Taxonomy on Online Game Security
+  authors: J. Ki, J. Cheon, J. Kang, and D. Kim
+  venue: Proc. of 2nd International conference on Application and Development of Computer Games, pp. 1-7, 2003
+  year: 2003
+  url: https://dl.acm.org/doi/10.1108/02640470410520122
+- title: Nonlinearity of Boolean Functions and Hyperelliptic Curves
+  authors: J. Cheon and S. Chee
+  venue: SIAM J. on Discrete Mathematics, Vol. 16, No. 3, pp. 354-365, 2003
+  year: 2003
+  url: https://epubs.siam.org/doi/10.1137/S0895480199366251
+- title: Fast Elliptic Curve Point Counting Using Gaussian Normal Basis
+  authors: Hae Young Kim, Jung Youl Park, Jung Hee Cheon, Je Hong Park, Jae Heon Kim and Sang Geun Hahn
+  venue: Proc. of ANTS 2002
+  year: 2002
+  url: https://link.springer.com/chapter/10.1007/3-540-45455-1_24
+- title: Improved Impossible Differential Cryptanalysis of Rijndael and Crypton
+  authors: J. Cheon, M. Kim, K. Kim, J. Lee, and S. Kang
+  venue: Proc. of ICISC 2001, LNCS 2288, pp. 39-49, 2001
+  year: 2001
+  url: https://link.springer.com/chapter/10.1007/3-540-45861-1_4
+- title: An Efficient Implementation of Braid Groups
+  authors: J. Cha, K. Ko, S. Lee, J. Han, and J. Cheon
+  venue: Proc. of ASIACRYPT 2001, LNCS 2248, pp. 144-156, 2001
+  year: 2001
+  url: https://link.springer.com/chapter/10.1007/3-540-45682-1_9
+- title: 'Strong Adaptive Chosen-Ciphertext Attacks with Memory Dump(or: The Importance of the Order of Decryption and Validation)'
+  authors: S. Kim, J. Cheon, M. Jove, S. Lim, M. Mambo, D. won, and Y. Zheng
+  venue: Proc. of Cryptolgraphy and Coding, LNCS 2260, pp. 114-127, 2001
+  year: 2001
+  url: https://link.springer.com/chapter/10.1007/3-540-45325-3_11
+- title: Nonlinear Vector Resilient Functions
+  authors: J. Cheon
+  venue: Proc. of CRYPTO 2001, LNCS 2139, pp. 458-469, 2001
+  year: 2001
+  url: https://link.springer.com/chapter/10.1007/3-540-44647-8_27
+- title: Impossible Differential Cryptanalysis of Hierocrypt-3 Reduced to 3 Rounds
+  authors: J. Cheon, M. Kim, and K. Kim
+  venue: Proc. of NESSIE 2nd Workshop, 2001
+  year: 2001
+- title: Elliptic Curves and Resilient Functions
+  authors: J. Cheon and S. Chee
+  venue: Proc. of ICISC 2000, LNCS 2015, pp. 64-72, 2000
+  year: 2000
+  url: https://link.springer.com/chapter/10.1007/3-540-45247-8_6
+- title: Elliptic Curve Discrete Logarithms and Wieferich Primes
+  authors: J. Cheon, D. Lee, and S. Hahn
+  venue: Proc. of JWISC 2000, pp. 53-60, 2000
+  year: 2000
+- title: New Public-Key Cryptosystem Using Braid Groups
+  authors: K. Ko, S. Lee, J. Cheon, J. Han, J. Kang, and C. Park
+  venue: Proc. of CRYPTO 2000, LNCS 1880, pp. 166-183, 2000
+  year: 2000
+  url: https://link.springer.com/chapter/10.1007/3-540-44598-6_10
+- title: On remarks of Lifting Problems for Elliptic Curves
+  authors: H. Kim, J. Cheon, and S. Hahn
+  venue: Advanced Studies in Contemporary Mathematics, Vol. 2, pp. 21-36, 2000
+  year: 2000
+  url: https://www.math.snu.ac.kr/~jhcheon/publications/2000/ACMS00_KCH.pdf
+- title: S-boxes with controllable Nonlinearity
+  authors: J. Cheon, S. Chee, and C. Park
+  venue: Proc. of EUROCRYPT 1999, LNCS 1592, pp. 286-294, 1999
+  year: 1999
+  url: https://link.springer.com/chapter/10.1007/3-540-48910-X_20
+- title: The Orders of the Reductions of a Point in the Mordell-Weil Group of an Elliptic Curve
+  authors: J. Cheon and S. Hahn
+  venue: Acta Arithmetica, Vol. 88, No. 3, pp. 219-222, 1999
+  year: 1999
+  url: https://eudml.org/doc/207242
+- title: Elliptic Curve Lifting Problem and its Applications
+  authors: H. Kim, J. Cheon, and S. Hahn
+  venue: Proc. of the Japan Academy, Vol. 75, Ser. A, No. 9, pp. 166-169, 1999
+  year: 1999
+  url: https://projecteuclid.org/journals/proceedings-of-the-japan-academy-series-a-mathematical-sciences/volume-75/issue-9/Elliptic-Curve-Lifting-Problem-and-Its-Applications/10.3792/pjaa.75.166.full
+- title: Scalar Multiplication on Elliptic Curves by Frobenius Expansions
+  authors: J. Cheon, S. Park, C. Park, and S. Hahn
+  venue: ETRI Journal, Vol. 21, No. 1, pp. 27-38, 1999
+  year: 1999
+  url: https://onlinelibrary.wiley.com/doi/abs/10.4218/etrij.99.0199.0102
+- title: Two Efficient Algorithms for Arithmetic of Elliptic Curves Using Frobenius Map
+  authors: J. Cheon, S. M. Park, S. W. Park, and D. Kim
+  venue: Proc. of PKC 1998, LNCS 1431, pp. 195-202, 1998
+  year: 1998
+  url: https://link.springer.com/chapter/10.1007/BFb0054025
+- title: Explicit Valuations of Division Polynomials of an Elliptic Curve
+  authors: J. Cheon and S. Hahn
+  venue: Manuscripta Math., Vol. 97, No. 3, pp. 319-328, 1998
+  year: 1998
+  url: https://link.springer.com/article/10.1007/s002290050104
+- title: The Orders of the Reductions of a Point in the Mordell-Weil Group of an Elliptic Curve
+  authors: J. Cheon and S. Hahn
+  venue: RIMS Kokyuroku, pp. 34-43, 1997
+  year: 1997
+  url: https://eudml.org/doc/207242
+- title: Division Polynomials of Elliptic Curves over Finite Field
+  authors: J. Cheon and S. Hahn
+  venue: Proc. of Japan Acad. Vol. 72, Ser. A, No. 10, pp. 226-227
+  year: 1997
+  url: https://projecteuclid.org/journals/proceedings-of-the-japan-academy-series-a-mathematical-sciences/volume-72/issue-10/Division-polynomials-of-elliptic-curves-over-finite-fields/10.3792/pjaa.72.226.full
+  year_inferred: true

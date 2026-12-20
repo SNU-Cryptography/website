@@ -1,0 +1,313 @@
+# 구성원 목록. 들어오거나 졸업하면 여기만 고치면 됩니다.
+#
+# current  재학생      ko, en, since(입학 연도), url(개인 페이지, 선택)
+# postdocs 박사후연구원 en(또는 ko), since
+# phd      박사 졸업생  graduated(YYYY.MM), ko, en, position_ko, position_en, url
+# ms       석사 졸업생  graduated, ko, en
+# mis      수리정보과학과 졸업생  ko, cohort(기수), term(선택), thesis(논문 제목)
+#
+# 졸업하면 current에서 지우고 phd나 ms 맨 위에 더합니다.
+
+current:
+- ko: 여용동
+  en: Yongdong Yeo
+  since: 2022
+  url: https://yongdongyeo.github.io
+- ko: 김태성
+  en: Taeseong Kim
+  since: 2023
+  url: https://taseong.github.io/
+- ko: 정준영
+  en: Junyoung Jung
+  since: 2021
+- ko: 장대현
+  en: Daehyun Jang
+  since: 2024
+- ko: 임준호
+  en: Junho Lim
+  since: 2025
+- ko: 강재희
+  en: Jaehee Kang
+  since: 2025
+- ko: 이하늬
+  en: Hanee Rhee
+  since: 2025
+- ko: 이준호
+  en: Junho Lee
+  since: 2025
+- ko: 주현철
+  en: Hyeoncheol Joo
+  since: 2026
+- ko: 조경아
+  en: Kyungah Cho
+  since: 2026
+postdocs:
+- en: Kevin Choi
+  since: 2025
+phd:
+- graduated: '2026.02'
+  ko: 강민식
+  en: Minsik Kang
+  position_ko: 세종대학교 교수
+  position_en: Sejong University
+  url: http://mskang0503.github.io
+- graduated: '2025.02'
+  ko: 김재윤
+  en: Jae-yun Kim
+  position_ko: Postdoctoral Researcher at Ulsan National Institute of Science & Technology
+  position_en: UNIST
+- graduated: '2025.02'
+  ko: 최형민
+  en: Hyeongmin Choe
+  position_ko: Postdoctoral Researcher at University of Luxembourg
+  position_en: University of Luxembourg
+  url: http://hmchoe0528.github.io
+- graduated: '2024.08'
+  ko: 박재현
+  en: Jai Hyun Park
+  position_ko: Researcher at FHELab in Lyon, France
+  position_en: CryptoLab
+  url: http://jaihyunp.github.io
+- graduated: '2024.02'
+  ko: 조원희
+  en: Wonhee Cho
+  position_ko: Researcher at Intel
+  position_en: Intel
+  url: http://wony0404.github.io
+- graduated: '2023.08'
+  ko: 이기우
+  en: Keewoo Lee
+  position_ko: Researcher at Ethereum Foundation
+  position_en: Ethereum Foundation
+  url: https://scholar.google.com/citations?user=rzBcBq0AAAAJ&hl=en
+- graduated: '2022.02'
+  ko: 홍승완
+  en: Seungwan Hong
+  position_ko: Postdoctoral Researcher at Yale University
+  position_en: Yale University
+  url: http://swanhong.github.io
+- graduated: '2021.02'
+  ko: 김두형
+  en: Duhyeong Kim
+  position_ko: Researcher at Meta
+  position_en: Meta
+  url: http://du1204.github.io
+- graduated: '2020.02'
+  ko: 김동우
+  en: Dongwoo Kim
+  position_ko: 동국대학교 교수
+  position_en: Dongguk University
+  url: http://dwkim606.github.io
+- graduated: '2020.02'
+  ko: 김지승
+  en: Jiseung Kim
+  position_ko: 전북대학교 교수
+  position_en: Jeonbuk National Univ.
+- graduated: '2020.02'
+  ko: 손용하
+  en: Yongha Son
+  position_ko: 성신여자대학교 교수
+  position_en: Sungshin Women's University
+- graduated: '2019.08'
+  ko: 김안드레이
+  en: Andrey Kim
+  position_ko: Chief Technology Officer & Co-Founder at Altbridge
+  position_en: Altbridge
+- graduated: '2019.08'
+  ko: 이주희
+  en: Joohee Lee
+  position_ko: 성신여자대학교 교수
+  position_en: Sungshin Women's University
+- graduated: '2019.08'
+  ko: 정진혁
+  en: Jinhyuck Jeong
+  position_ko: 삼성 SDS
+  position_en: Samsung SDS
+- graduated: '2019.02'
+  ko: 한규형
+  en: Kyoohyung Han
+  position_ko: 삼성 SDS
+  position_en: Samsung SDS
+- graduated: '2018.02'
+  ko: 김진수
+  en: Jinsu Kim
+  position_ko: 해군사관학교 교수
+  position_en: Republic of Korea Naval Academy
+- graduated: '2018.02'
+  ko: 송용수
+  en: Yongsoo Song
+  position_ko: 서울대학교 교수
+  position_en: Seoul National Univ.
+  url: https://yongsoosong.github.io/
+- graduated: '2017.08'
+  ko: 이창민
+  en: Changmin Lee
+  position_ko: 고려대학교 정보보호대학원 교수
+  position_en: Korea University
+- graduated: '2017.08'
+  ko: 정희원
+  en: Heewon Chung
+  position_ko: 전북대학교 소프트웨어공학과 교수
+  position_en: Jeonbuk National University
+  url: https://sites.google.com/site/runghyun/
+- graduated: '2017.02'
+  ko: 김미란
+  en: Miran Kim
+  position_ko: 한양대학교 수학과 교수
+  position_en: Hanyang Univ.
+  url: https://k-miran.github.io/
+- graduated: '2016.08'
+  ko: 류한솔
+  en: Hansol Ryu
+  position_ko: 국가보안기술연구소 선임연구원
+  position_en: National Security Research Institute
+- graduated: '2015.08'
+  ko: 홍현숙
+  en: Hyunsook Hong
+  position_ko: 삼성전자 메모리사업부 책임연구원
+  position_en: Samsung Electronics
+- graduated: '2015.02'
+  ko: 김진수
+  en: Jinsu Kim
+  position_ko: 삼성리서치 책임연구원
+  position_en: Samsung Electronics
+- graduated: '2014.02'
+  ko: 김태찬
+  en: Taechan Kim
+  position_ko: 가천대학교 교수
+  position_en: Gachon Univ.
+- graduated: '2013.02'
+  ko: 이형태
+  en: Hyung Tae Lee
+  position_ko: 중앙대학교 소프트웨어학부 교수
+  position_en: Chung-Ang Univ.
+  url: http://www.hyungtaelee.com/
+- graduated: '2013.02'
+  ko: 김홍태
+  en: Hongtae Kim
+  position_ko: 공군사관학교 교수부 수학과 교수
+  position_en: Korea Air Force Academy
+- graduated: '2012.08'
+  ko: 김성욱
+  en: Sungwook Kim
+  position_ko: 서울여자대학교 정보보호학과 교수
+  position_en: Seoul Women's Univ.
+- graduated: '2012.08'
+  ko: 김명선
+  en: Myungsun Kim
+  position_ko: 가천대학교 금융수학과 교수
+  position_en: Gachon Univ.
+- graduated: '2012.02'
+  ko: 김민규
+  en: Minkyu Kim
+  position_ko: 국가보안기술연구소 선임연구원
+  position_en: National Security Research Institute
+- graduated: '2011.02'
+  ko: 서재홍
+  en: Jae Hong Seo
+  position_ko: 한양대학교 수학과 교수
+  position_en: Hanyang Univ.
+  url: https://sites.google.com/site/jhsbhs/
+- graduated: '2010.02'
+  ko: 홍정대
+  en: Jungdae Hong
+  position_ko: 국군기무사령부
+  position_en: Defense Security Command
+ms:
+- graduated: '2025.02'
+  ko: 김우태
+  en: Wootae Kim
+- graduated: '2024.02'
+  ko: 김승홍
+  en: Seunghong Kim
+- graduated: '2020.08'
+  ko: 이승범
+  en: Seung Beom Lee
+- graduated: '2017.02'
+  ko: 이지은
+  en: Jieun Lee
+- graduated: '2016.08'
+  ko: 이유현
+  en: Yoohyeon Lee
+- graduated: '2014.02'
+  ko: 전민영
+  en: Min Young Jun
+- graduated: '2012.02'
+  ko: 홍병도
+  en: Byungdo Hong
+- graduated: '2011.02'
+  ko: 주치홍
+  en: Chihong Ju
+- graduated: '2009.02'
+  ko: 박현섭
+  en: Hyunsup Park
+- graduated: '2007.02'
+  ko: 정명인
+  en: Myeong In Jeong
+- graduated: '2006.02'
+  ko: 김준호
+  en: Junho Kim
+- graduated: '2005.02'
+  ko: 김은미
+  en: Eun Mi Kim
+- graduated: '2005.02'
+  ko: 강귀원
+  en: Kwiwon Kang
+- graduated: '2004.02'
+  ko: 윤세진
+  en: Se-Jin Yoon
+- graduated: '2003.02'
+  ko: 기준백
+  en: Junbaek Ki
+- graduated: '2003.02'
+  ko: 이정연
+  en: Jung-Yeun Lee
+mis:
+- ko: 신호
+  cohort: 9
+  thesis: 공정거래법 위반사건 온라인 진술조사 제도 도입 필요성 연구
+- ko: 이은빈
+  cohort: 8
+  thesis: 제 3자 보관 개인정보에 대한 증거수집과정에서의 동형암호 활용방안
+- ko: 정덕채
+  cohort: 8
+  thesis: 스마트폰 포렌식의 특수성과 효율적인 증거확보 방안- 동형암호 기술의 이용과 법률적 제도 보완에 대한 제언 -
+- ko: 백승주
+  cohort: 7
+  thesis: 동형암호와 AI 분석 기법을 활용한 자금세탁방지 제도 개선 방안 연구
+- ko: 이현규
+  cohort: 7
+  thesis: 정부기관 간 민감정보 노출 방지를 위한 동형암호 도입방안에 대한 연구
+- ko: 김상현
+  cohort: 6
+  thesis: 동형암호를 이용한 프라이버시 보존 데이터 분석의 법제도적 문제
+- ko: 서인덕
+  cohort: 6
+  thesis: 개인정보의 비식별화 방안에 대한 연구 - 형사공탁에서의 피해자 개인정보 중심으로 -
+- ko: 양양한
+  cohort: 5
+  thesis: 디지털 성범죄 대응 방안 연구 - 디지털포렌식 관점에서
+- ko: 오미경
+  cohort: 5
+  thesis: 디지털 증거 선별 압수수색에 따른 문제점 해결을 위한 기술적 바안 연구 - 동형암호를 이용하여 -
+- ko: 최훈제
+  cohort: 5
+  thesis: 가상화폐 압수수색 표준절차 및 정족수 다중서명을 이용한 압수물관리방안 제안
+- ko: 김영철
+  cohort: 4
+  thesis: 디지털 본래증거 압수방안 연구
+- ko: 강석한
+  cohort: 3
+  thesis: 전자정보 압수수색에서의 참여권 보장을 위한 기술적 조치 연구 - 임계 암호시스템을 이용하여
+- ko: 허철회
+  cohort: 3
+  thesis: 선별압수시 난수성검증을 이용한 안티포렌식 파일 압수방안 연구
+  term: 2016년 전기
+- ko: 이상미
+  cohort: 2
+  thesis: 관련성 없는 디지털증거 삭제시 이중해쉬를 이용한 무결성 입증 방안
+  term: 2015년 전기
+- ko: 이희범
+  cohort: 1
+  thesis: 암호화된 디지털 증거물에 대한 해독방안연구 - 수사적 관점을 중심으로
+  term: 2014년 후기

@@ -1,0 +1,15 @@
+# 천정희 교수 연구실 웹사이트 (GitHub Pages / Jekyll)
+# 내용은 _data/ 아래 파일에서 고칩니다. 이 파일은 거의 바꿀 일이 없습니다.
+title: Jung Hee Cheon
+# 디자인: a(클래식 교수 홈페이지) 또는 c(연구 쇼케이스). C로 빌드하려면
+#   jekyll build --config _config.yml,_config_c.yml
+style: a
+# 데모 표시: 맨 위에 데모 안내 띠를 두고 검색 엔진에 색인하지 말라고 알립니다. 실제 사이트로 쓸 때 false로 바꿉니다.
+demo: true
+# 데이터 파일을 고치는 GitHub 편집 화면 주소
+edit_base: https://github.com/SNU-Cryptography/website/edit/main/_data/
+markdown: kramdown
+exclude: [README.md, Gemfile, Gemfile.lock, _site, _config_c.yml, _chooser, .github]
+defaults:
+- scope: { path: "" }
+  values: { layout: base }
